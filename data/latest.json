@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T03:37:43.055Z",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:18:29.230Z",
   "projects": [
     {
       "id": "elementalsouls/Claude-BugHunter",
@@ -10,26 +10,26 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "ai_summary": "Claude-BugHunter - A Claude Code skill bundle for bug hunting and external red-team work - 85 skill... 使用 Python 开发。",
       "language": "Python",
-      "stars": 31914,
-      "forks": 3225,
-      "stars_today": 1587,
+      "stars": 33591,
+      "forks": 3328,
+      "stars_today": 1595,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI",
         "Skills"
       ],
-      "security_score": 95,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 2799,
-        "repo_age_days": 210,
+        "author_age_days": 2800,
+        "repo_age_days": 211,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 39,
-        "pr_count": 275,
-        "star_fork_ratio": 9.9
+        "issue_count": 32,
+        "pr_count": 286,
+        "star_fork_ratio": 10.09
       },
-      "trending_days": 15,
+      "trending_days": 16,
       "first_seen": "2026-11-17T00:00:00.000Z"
     },
     {
@@ -40,9 +40,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "ai_summary": "superpowers - An agentic skills framework & software development methodology that works. 使用 Shell 开发。",
       "language": "Shell",
-      "stars": 330690,
-      "forks": 29605,
-      "stars_today": 1022,
+      "stars": 331722,
+      "forks": 29680,
+      "stars_today": 973,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -51,45 +51,16 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 6535,
-        "repo_age_days": 418,
+        "author_age_days": 6536,
+        "repo_age_days": 419,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 382,
+        "issue_count": 386,
         "pr_count": 1407,
-        "star_fork_ratio": 11.17
+        "star_fork_ratio": 11.18
       },
-      "trending_days": 15,
+      "trending_days": 16,
       "first_seen": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "id": "cathrynlavery/diagram-design",
-      "name": "diagram-design",
-      "owner": "cathrynlavery",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "ai_summary": "diagram-design - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory... 使用 HTML 开发。",
-      "language": "HTML",
-      "stars": 77258,
-      "forks": 5392,
-      "stars_today": 897,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 2763,
-        "repo_age_days": 229,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 31,
-        "pr_count": 396,
-        "star_fork_ratio": 14.33
-      },
-      "trending_days": 13,
-      "first_seen": "2026-11-19T00:00:00.000Z"
     },
     {
       "id": "firecrawl/firecrawl",
@@ -99,9 +70,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "ai_summary": "firecrawl - Firecrawl is the knowledge infrastructure to make your agents smarter. It connec... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 214639,
-      "forks": 11441,
-      "stars_today": 814,
+      "stars": 215720,
+      "forks": 11502,
+      "stars_today": 839,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -110,15 +81,44 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 1281,
-        "repo_age_days": 960,
+        "author_age_days": 1282,
+        "repo_age_days": 961,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 856,
-        "pr_count": 4910,
-        "star_fork_ratio": 18.76
+        "issue_count": 871,
+        "pr_count": 4920,
+        "star_fork_ratio": 18.75
       },
-      "trending_days": 13,
+      "trending_days": 14,
+      "first_seen": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "id": "cathrynlavery/diagram-design",
+      "name": "diagram-design",
+      "owner": "cathrynlavery",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "ai_summary": "diagram-design - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory... 使用 HTML 开发。",
+      "language": "HTML",
+      "stars": 78152,
+      "forks": 5437,
+      "stars_today": 809,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2764,
+        "repo_age_days": 230,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 33,
+        "pr_count": 398,
+        "star_fork_ratio": 14.37
+      },
+      "trending_days": 14,
       "first_seen": "2026-11-19T00:00:00.000Z"
     },
     {
@@ -129,9 +129,9 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "ai_summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sh…",
       "language": "Python",
-      "stars": 20318,
-      "forks": 2887,
-      "stars_today": 799,
+      "stars": 21226,
+      "forks": 2957,
+      "stars_today": 790,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -139,15 +139,15 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 2134,
-        "repo_age_days": 511,
+        "author_age_days": 2136,
+        "repo_age_days": 513,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 22,
-        "pr_count": 538,
-        "star_fork_ratio": 7.04
+        "issue_count": 33,
+        "pr_count": 548,
+        "star_fork_ratio": 7.18
       },
-      "trending_days": 12,
+      "trending_days": 13,
       "first_seen": "2026-11-20T00:00:00.000Z"
     },
     {
@@ -155,13 +155,13 @@
       "name": "last30days-skill",
       "owner": "mvanhorn",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "ai_summary": "last30days-skill - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark... 使用 Python 开发。",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "ai_summary": "last30days-skill - The #1 agentic social search engine. AI agent skill that researches any topic ac... 使用 Python 开发。",
       "language": "Python",
-      "stars": 79030,
-      "forks": 7150,
-      "stars_today": 757,
-      "stars_this_week": 4939,
+      "stars": 79815,
+      "forks": 7323,
+      "stars_today": 693,
+      "stars_this_week": 4684,
       "category": "hot",
       "tags": [
         "AI",
@@ -170,45 +170,16 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 5880,
-        "repo_age_days": 312,
+        "author_age_days": 5881,
+        "repo_age_days": 313,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 50,
-        "pr_count": 1361,
-        "star_fork_ratio": 11.05
+        "issue_count": 35,
+        "pr_count": 1375,
+        "star_fork_ratio": 10.9
       },
-      "trending_days": 15,
+      "trending_days": 16,
       "first_seen": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "id": "jingyaogong/minimind",
-      "name": "minimind",
-      "owner": "jingyaogong",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "ai_summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "stars": 74371,
-      "forks": 9867,
-      "stars_today": 699,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 2450,
-        "repo_age_days": 857,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 81,
-        "pr_count": 219,
-        "star_fork_ratio": 7.54
-      },
-      "trending_days": 9,
-      "first_seen": "2026-11-23T00:00:00.000Z"
     },
     {
       "id": "HKUDS/CLI-Anything",
@@ -218,9 +189,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "ai_summary": "CLI-Anything - \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything... 使用 Python 开发。",
       "language": "Python",
-      "stars": 69508,
-      "forks": 6533,
-      "stars_today": 618,
+      "stars": 70178,
+      "forks": 6586,
+      "stars_today": 577,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -229,47 +200,45 @@
       ],
       "security_score": 95,
       "security_details": {
-        "author_age_days": 1478,
-        "repo_age_days": 268,
+        "author_age_days": 1479,
+        "repo_age_days": 269,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 368,
-        "pr_count": 538,
-        "star_fork_ratio": 10.64
+        "issue_count": 384,
+        "pr_count": 551,
+        "star_fork_ratio": 10.66
       },
-      "trending_days": 14,
+      "trending_days": 15,
       "first_seen": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "mjmirza/app-store-compliance",
-      "name": "app-store-compliance",
-      "owner": "mjmirza",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "ai_summary": "app-store-compliance - Avoid common App Store and Google Play rejections. Open playbook and pre-submiss... 使用 Shell 开发。",
-      "language": "Shell",
-      "stars": 10245,
-      "forks": 863,
-      "stars_today": 571,
+      "id": "jingyaogong/minimind",
+      "name": "minimind",
+      "owner": "jingyaogong",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "ai_summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 75047,
+      "forks": 9941,
+      "stars_today": 557,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "AI",
-        "Skills",
-        "Agent"
+        "AI"
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 3292,
-        "repo_age_days": 178,
+        "author_age_days": 2451,
+        "repo_age_days": 859,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 33,
-        "pr_count": 1047,
-        "star_fork_ratio": 11.87
+        "issue_count": 83,
+        "pr_count": 221,
+        "star_fork_ratio": 7.55
       },
-      "trending_days": 13,
-      "first_seen": "2026-11-19T00:00:00.000Z"
+      "trending_days": 10,
+      "first_seen": "2026-11-23T00:00:00.000Z"
     },
     {
       "id": "toeverything/AFFiNE",
@@ -279,9 +248,9 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "ai_summary": "AFFiNE - There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-ge... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 81356,
-      "forks": 6111,
-      "stars_today": 485,
+      "stars": 81885,
+      "forks": 6136,
+      "stars_today": 463,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -289,16 +258,47 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 2122,
-        "repo_age_days": 1584,
+        "author_age_days": 2123,
+        "repo_age_days": 1585,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 666,
-        "pr_count": 10875,
-        "star_fork_ratio": 13.31
+        "issue_count": 680,
+        "pr_count": 10896,
+        "star_fork_ratio": 13.35
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "google-labs-code/stitch-skills",
+      "name": "stitch-skills",
+      "owner": "google-labs-code",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "ai_summary": "stitch-skills - A library of Agent Skills designed to work with the Stitch MCP server. Each skil... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 15875,
+      "forks": 1836,
+      "stars_today": 400,
+      "stars_this_week": 2668,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 1010,
+        "repo_age_days": 320,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 20,
+        "pr_count": 93,
+        "star_fork_ratio": 8.65
       },
       "trending_days": 1,
-      "first_seen": "2026-12-02T00:00:00.000Z"
+      "first_seen": "2026-12-03T00:00:00.000Z"
     }
   ],
   "stats": {

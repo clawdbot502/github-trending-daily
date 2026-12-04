@@ -628,6 +628,322 @@
           "Agent": 5
         }
       }
+    },
+    {
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T15:22:49.127Z",
+      "projects": [
+        {
+          "id": "mattpocock/skills",
+          "name": "skills",
+          "owner": "mattpocock",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
+          "language": "Shell",
+          "stars": 339149,
+          "forks": 28619,
+          "stars_today": 743,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 3503,
+            "repo_age_days": 304,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 254,
+            "pr_count": 246,
+            "star_fork_ratio": 11.85
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "TauricResearch/TradingAgents",
+          "name": "TradingAgents",
+          "owner": "TauricResearch",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "description": "TradingAgents: Towards Agentic Finance Research",
+          "ai_summary": "TradingAgents - TradingAgents: Towards Agentic Finance Research 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 124850,
+          "forks": 23858,
+          "stars_today": 212,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "金融",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 708,
+            "repo_age_days": 706,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 165,
+            "pr_count": 1099,
+            "star_fork_ratio": 5.23
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "ChromeDevTools/chrome-devtools-mcp",
+          "name": "chrome-devtools-mcp",
+          "owner": "ChromeDevTools",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "ai_summary": "chrome-devtools-mcp - Chrome DevTools for coding agents 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 60496,
+          "forks": 4862,
+          "stars_today": 156,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 4295,
+            "repo_age_days": 449,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 75,
+            "pr_count": 2316,
+            "star_fork_ratio": 12.44
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "ravindu644/Droidspaces-OSS",
+          "name": "Droidspaces-OSS",
+          "owner": "ravindu644",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+          "ai_summary": "Droidspaces-OSS - A lightweight, LXC-like container runtime for Android and Linux. Run full Linux ... 使用 Kotlin 开发。",
+          "language": "Kotlin",
+          "stars": 2947,
+          "forks": 318,
+          "stars_today": 134,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 1381,
+            "repo_age_days": 289,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 5,
+            "pr_count": 279,
+            "star_fork_ratio": 9.27
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "Infisical/infisical",
+          "name": "infisical",
+          "owner": "Infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "ai_summary": "infisical - Infisical is the open-source platform for securing secrets, certificates, access... 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 31170,
+          "forks": 2525,
+          "stars_today": 102,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1627,
+            "repo_age_days": 1582,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 895,
+            "pr_count": 8408,
+            "star_fork_ratio": 12.34
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "stablyai/orca",
+          "name": "orca",
+          "owner": "stablyai",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 155925,
+          "forks": 10011,
+          "stars_today": 0,
+          "stars_this_week": 14192,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 1367,
+            "repo_age_days": 262,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 10849,
+            "pr_count": 40633,
+            "star_fork_ratio": 15.58
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "elementalsouls/Claude-BugHunter",
+          "name": "Claude-BugHunter",
+          "owner": "elementalsouls",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "ai_summary": "Claude-BugHunter - A Claude Code skill bundle for bug hunting and external red-team work - 85 skill... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 35117,
+          "forks": 3470,
+          "stars_today": 0,
+          "stars_this_week": 10237,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2801,
+            "repo_age_days": 213,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 9,
+            "pr_count": 293,
+            "star_fork_ratio": 10.12
+          },
+          "trending_days": 17,
+          "first_seen": "2026-11-17T00:00:00.000Z"
+        },
+        {
+          "id": "obra/superpowers",
+          "name": "superpowers",
+          "owner": "obra",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "ai_summary": "superpowers - An agentic skills framework & software development methodology that works. 使用 Shell 开发。",
+          "language": "Shell",
+          "stars": 332657,
+          "forks": 29811,
+          "stars_today": 0,
+          "stars_this_week": 6302,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 6537,
+            "repo_age_days": 420,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 389,
+            "pr_count": 1409,
+            "star_fork_ratio": 11.16
+          },
+          "trending_days": 17,
+          "first_seen": "2026-11-17T00:00:00.000Z"
+        },
+        {
+          "id": "cathrynlavery/diagram-design",
+          "name": "diagram-design",
+          "owner": "cathrynlavery",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "ai_summary": "diagram-design - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory... 使用 HTML 开发。",
+          "language": "HTML",
+          "stars": 79035,
+          "forks": 5537,
+          "stars_today": 0,
+          "stars_this_week": 4878,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2765,
+            "repo_age_days": 231,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 39,
+            "pr_count": 401,
+            "star_fork_ratio": 14.27
+          },
+          "trending_days": 15,
+          "first_seen": "2026-11-19T00:00:00.000Z"
+        },
+        {
+          "id": "zhouxiaoka/autoclip",
+          "name": "autoclip",
+          "owner": "zhouxiaoka",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "ai_summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sh…",
+          "language": "Python",
+          "stars": 21977,
+          "forks": 3064,
+          "stars_today": 0,
+          "stars_this_week": 4778,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2137,
+            "repo_age_days": 514,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 33,
+            "pr_count": 579,
+            "star_fork_ratio": 7.17
+          },
+          "trending_days": 14,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 10,
+        "hot": 10,
+        "gem": 0,
+        "by_tag": {
+          "AI": 7,
+          "Skills": 6,
+          "Agent": 5,
+          "金融": 1
+        }
+      }
     }
   ]
 }

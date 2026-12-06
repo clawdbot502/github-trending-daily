@@ -1,37 +1,36 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T15:57:00.561Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T15:58:32.592Z",
   "projects": [
     {
-      "id": "mattpocock/skills",
-      "name": "skills",
-      "owner": "mattpocock",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
-      "language": "Shell",
-      "stars": 340163,
-      "forks": 28825,
-      "stars_today": 1117,
+      "id": "RinDig/icm-architect",
+      "name": "icm-architect",
+      "owner": "RinDig",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "ai_summary": "icm-architect - Agent skill: design any process, idea, or problem into an ICM workspace (folder ... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 6861,
+      "forks": 579,
+      "stars_today": 2810,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "AI",
         "Skills",
         "Agent"
       ],
-      "security_score": 100,
+      "security_score": 85,
       "security_details": {
-        "author_age_days": 3504,
-        "repo_age_days": 305,
+        "author_age_days": 901,
+        "repo_age_days": 141,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 245,
-        "pr_count": 254,
-        "star_fork_ratio": 11.8
+        "issue_count": 16,
+        "pr_count": 20,
+        "star_fork_ratio": 11.85
       },
-      "trending_days": 2,
-      "first_seen": "2026-12-04T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-06T00:00:00.000Z"
     },
     {
       "id": "Niko1221/Strata",
@@ -41,9 +40,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "ai_summary": "Strata - Big AI models on any consumer hardware: one-click install for Windows / Linux / ... 使用 C++ 开发。",
       "language": "C++",
-      "stars": 51665,
-      "forks": 5939,
-      "stars_today": 787,
+      "stars": 53110,
+      "forks": 6110,
+      "stars_today": 1171,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -51,45 +50,15 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 1981,
-        "repo_age_days": 71,
+        "author_age_days": 1982,
+        "repo_age_days": 72,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 2116,
-        "pr_count": 3929,
-        "star_fork_ratio": 8.7
+        "issue_count": 2338,
+        "pr_count": 4039,
+        "star_fork_ratio": 8.69
       },
-      "trending_days": 1,
-      "first_seen": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "id": "VoltAgent/awesome-design-md",
-      "name": "awesome-design-md",
-      "owner": "VoltAgent",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "ai_summary": "awesome-design-md - A collection of DESIGN.md files analysis by popular brand design systems. Drop o... 使用 多语言 开发。",
-      "language": "",
-      "stars": 134292,
-      "forks": 14727,
-      "stars_today": 687,
-      "stars_this_week": 3289,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 85,
-      "security_details": {
-        "author_age_days": 644,
-        "repo_age_days": 248,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 303,
-        "pr_count": 65,
-        "star_fork_ratio": 9.12
-      },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-05T00:00:00.000Z"
     },
     {
@@ -100,9 +69,9 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "ai_summary": "infisical - Infisical is the open-source platform for securing secrets, certificates, access... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 31735,
-      "forks": 2663,
-      "stars_today": 513,
+      "stars": 32376,
+      "forks": 2750,
+      "stars_today": 702,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -112,44 +81,44 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 1628,
-        "repo_age_days": 1583,
+        "author_age_days": 1629,
+        "repo_age_days": 1584,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 892,
-        "pr_count": 8454,
-        "star_fork_ratio": 11.92
+        "issue_count": 905,
+        "pr_count": 8483,
+        "star_fork_ratio": 11.77
       },
-      "trending_days": 2,
+      "trending_days": 3,
       "first_seen": "2026-12-04T00:00:00.000Z"
     },
     {
-      "id": "Alishahryar1/free-claude-code",
-      "name": "free-claude-code",
-      "owner": "Alishahryar1",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "ai_summary": "free-claude-code - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne... 使用 Python 开发。",
+      "id": "unslothai/unsloth",
+      "name": "unsloth",
+      "owner": "unslothai",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "ai_summary": "unsloth - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ... 使用 Python 开发。",
       "language": "Python",
-      "stars": 77000,
-      "forks": 11996,
-      "stars_today": 388,
+      "stars": 81519,
+      "forks": 7695,
+      "stars_today": 476,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI"
       ],
-      "security_score": 95,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 3795,
-        "repo_age_days": 310,
+        "author_age_days": 1117,
+        "repo_age_days": 1102,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 459,
-        "pr_count": 1174,
-        "star_fork_ratio": 6.42
+        "issue_count": 796,
+        "pr_count": 15891,
+        "star_fork_ratio": 10.59
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-05T00:00:00.000Z"
     },
     {
@@ -160,9 +129,9 @@
       "description": "Chrome DevTools for coding agents",
       "ai_summary": "chrome-devtools-mcp - Chrome DevTools for coding agents 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 60863,
-      "forks": 4978,
-      "stars_today": 346,
+      "stars": 61229,
+      "forks": 5060,
+      "stars_today": 405,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -171,103 +140,16 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 4296,
-        "repo_age_days": 450,
+        "author_age_days": 4297,
+        "repo_age_days": 451,
         "has_license": true,
         "has_readme": true,
         "issue_count": 78,
         "pr_count": 2316,
-        "star_fork_ratio": 12.23
+        "star_fork_ratio": 12.1
       },
-      "trending_days": 2,
+      "trending_days": 3,
       "first_seen": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "id": "bitcoin/bitcoin",
-      "name": "bitcoin",
-      "owner": "bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "ai_summary": "bitcoin - Bitcoin Core integration/staging tree 使用 C++ 开发。",
-      "language": "C++",
-      "stars": 91218,
-      "forks": 39602,
-      "stars_today": 309,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "Crypto"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 5830,
-        "repo_age_days": 5830,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 880,
-        "pr_count": 25751,
-        "star_fork_ratio": 2.3
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "id": "unslothai/unsloth",
-      "name": "unsloth",
-      "owner": "unslothai",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "ai_summary": "unsloth - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 81043,
-      "forks": 7620,
-      "stars_today": 175,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 1116,
-        "repo_age_days": 1101,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 776,
-        "pr_count": 15663,
-        "star_fork_ratio": 10.64
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "id": "ggml-org/llama.cpp",
-      "name": "llama.cpp",
-      "owner": "ggml-org",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "ai_summary": "llama.cpp - LLM inference in C/C++ 使用 C++ 开发。",
-      "language": "C++",
-      "stars": 137481,
-      "forks": 26600,
-      "stars_today": 169,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 1293,
-        "repo_age_days": 1365,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 2842,
-        "pr_count": 18211,
-        "star_fork_ratio": 5.17
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-05T00:00:00.000Z"
     },
     {
       "id": "ArnasDon/wacrm",
@@ -277,9 +159,9 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "ai_summary": "wacrm - Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeline... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 3149,
-      "forks": 7282,
-      "stars_today": 156,
+      "stars": 3464,
+      "forks": 7403,
+      "stars_today": 357,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -287,16 +169,133 @@
       ],
       "security_score": 85,
       "security_details": {
-        "author_age_days": 2481,
-        "repo_age_days": 233,
+        "author_age_days": 2482,
+        "repo_age_days": 234,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 31,
-        "pr_count": 649,
-        "star_fork_ratio": 0.43
+        "issue_count": 38,
+        "pr_count": 653,
+        "star_fork_ratio": 0.47
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "id": "jundot/omlx",
+      "name": "omlx",
+      "owner": "jundot",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "ai_summary": "omlx - LLM inference server with continuous batching & SSD caching for Apple Silicon — ... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 24655,
+      "forks": 2374,
+      "stars_today": 307,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2417,
+        "repo_age_days": 296,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 479,
+        "pr_count": 3094,
+        "star_fork_ratio": 10.39
       },
       "trending_days": 1,
+      "first_seen": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "bitcoin/bitcoin",
+      "name": "bitcoin",
+      "owner": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "ai_summary": "bitcoin - Bitcoin Core integration/staging tree 使用 C++ 开发。",
+      "language": "C++",
+      "stars": 91525,
+      "forks": 39679,
+      "stars_today": 276,
+      "stars_this_week": 496,
+      "category": "hot",
+      "tags": [
+        "Crypto"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 5831,
+        "repo_age_days": 5831,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 878,
+        "pr_count": 25761,
+        "star_fork_ratio": 2.31
+      },
+      "trending_days": 2,
       "first_seen": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "id": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 159713,
+      "forks": 10304,
+      "stars_today": 0,
+      "stars_this_week": 14537,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 1369,
+        "repo_age_days": 264,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 11217,
+        "pr_count": 41584,
+        "star_fork_ratio": 15.5
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "id": "elementalsouls/Claude-BugHunter",
+      "name": "Claude-BugHunter",
+      "owner": "elementalsouls",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "ai_summary": "Claude-BugHunter - A Claude Code skill bundle for bug hunting and external red-team work - 85 skill... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 35772,
+      "forks": 3537,
+      "stars_today": 0,
+      "stars_this_week": 8163,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2803,
+        "repo_age_days": 215,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 5,
+        "pr_count": 300,
+        "star_fork_ratio": 10.11
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-06T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -304,9 +303,9 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "AI": 6,
       "Skills": 5,
-      "Agent": 4,
+      "Agent": 3,
+      "AI": 6,
       "Crypto": 1
     }
   }

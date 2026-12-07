@@ -1569,6 +1569,320 @@
           "Crypto": 1
         }
       }
+    },
+    {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T20:14:38.195Z",
+      "projects": [
+        {
+          "id": "Niko1221/Strata",
+          "name": "Strata",
+          "owner": "Niko1221",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "ai_summary": "Strata - Big AI models on any consumer hardware: one-click install for Windows / Linux / ... 使用 C++ 开发。",
+          "language": "C++",
+          "stars": 55987,
+          "forks": 6471,
+          "stars_today": 2847,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 1983,
+            "repo_age_days": 74,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 2473,
+            "pr_count": 4160,
+            "star_fork_ratio": 8.65
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "RinDig/icm-architect",
+          "name": "icm-architect",
+          "owner": "RinDig",
+          "url": "https://github.com/RinDig/icm-architect",
+          "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "ai_summary": "icm-architect - Agent skill: design any process, idea, or problem into an ICM workspace (folder ... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 8532,
+          "forks": 775,
+          "stars_today": 1292,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 902,
+            "repo_age_days": 142,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 23,
+            "pr_count": 27,
+            "star_fork_ratio": 11.01
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "BitterSecurity/Decepticon",
+          "name": "Decepticon",
+          "owner": "BitterSecurity",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
+          "language": "Python",
+          "stars": 8426,
+          "forks": 1678,
+          "stars_today": 751,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 574,
+            "repo_age_days": 549,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 23,
+            "pr_count": 1134,
+            "star_fork_ratio": 5.02
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-07T00:00:00.000Z"
+        },
+        {
+          "id": "tt-a1i/archify",
+          "name": "archify",
+          "owner": "tt-a1i",
+          "url": "https://github.com/tt-a1i/archify",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "ai_summary": "archify - Turn any idea, plan, or codebase into an interactive diagram or one-page answer:... 使用 JavaScript 开发。",
+          "language": "JavaScript",
+          "stars": 105259,
+          "forks": 7227,
+          "stars_today": 713,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2696,
+            "repo_age_days": 236,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 370,
+            "pr_count": 1162,
+            "star_fork_ratio": 14.56
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-07T00:00:00.000Z"
+        },
+        {
+          "id": "Infisical/infisical",
+          "name": "infisical",
+          "owner": "Infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "ai_summary": "infisical - Infisical is the open-source platform for securing secrets, certificates, access... 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 33009,
+          "forks": 2879,
+          "stars_today": 582,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1631,
+            "repo_age_days": 1585,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 913,
+            "pr_count": 8518,
+            "star_fork_ratio": 11.47
+          },
+          "trending_days": 4,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "bitcoin/bitcoin",
+          "name": "bitcoin",
+          "owner": "bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "ai_summary": "bitcoin - Bitcoin Core integration/staging tree 使用 C++ 开发。",
+          "language": "C++",
+          "stars": 92027,
+          "forks": 39825,
+          "stars_today": 573,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Crypto"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 5832,
+            "repo_age_days": 5832,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 884,
+            "pr_count": 25777,
+            "star_fork_ratio": 2.31
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "unslothai/unsloth",
+          "name": "unsloth",
+          "owner": "unslothai",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "ai_summary": "unsloth - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 82049,
+          "forks": 7825,
+          "stars_today": 483,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1118,
+            "repo_age_days": 1104,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 713,
+            "pr_count": 16093,
+            "star_fork_ratio": 10.49
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "ChromeDevTools/chrome-devtools-mcp",
+          "name": "chrome-devtools-mcp",
+          "owner": "ChromeDevTools",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "ai_summary": "chrome-devtools-mcp - Chrome DevTools for coding agents 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 61713,
+          "forks": 5172,
+          "stars_today": 432,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 4298,
+            "repo_age_days": 452,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 79,
+            "pr_count": 0,
+            "star_fork_ratio": 11.93
+          },
+          "trending_days": 4,
+          "first_seen": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "jundot/omlx",
+          "name": "omlx",
+          "owner": "jundot",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "ai_summary": "omlx - LLM inference server with continuous batching & SSD caching for Apple Silicon — ... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 24986,
+          "forks": 2510,
+          "stars_today": 305,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 2418,
+            "repo_age_days": 297,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 529,
+            "pr_count": 3168,
+            "star_fork_ratio": 9.95
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "flectar/mail",
+          "name": "mail",
+          "owner": "flectar",
+          "url": "https://github.com/flectar/mail",
+          "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+          "ai_summary": "mail - Built from the ground up for speed. Flectar Mail delivers native performance, in... 使用 Rust 开发。",
+          "language": "Rust",
+          "stars": 2849,
+          "forks": 217,
+          "stars_today": 268,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1872,
+            "repo_age_days": 95,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 53,
+            "pr_count": 437,
+            "star_fork_ratio": 13.13
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-07T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 10,
+        "hot": 10,
+        "gem": 0,
+        "by_tag": {
+          "AI": 6,
+          "Skills": 5,
+          "Agent": 5,
+          "Crypto": 1
+        }
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T21:45:01.227Z",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T23:34:28.885Z",
   "projects": [
     {
       "id": "hindsightai/hindsight",
@@ -10,9 +10,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "ai_summary": "hindsight - Hindsight: Agent Memory That Learns 使用 Python 开发。",
       "language": "Python",
-      "stars": 68293,
-      "forks": 8207,
-      "stars_today": 1563,
+      "stars": 69627,
+      "forks": 8438,
+      "stars_today": 2236,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -21,196 +21,15 @@
       ],
       "security_score": 80,
       "security_details": {
-        "author_age_days": 326,
-        "repo_age_days": 405,
+        "author_age_days": 327,
+        "repo_age_days": 406,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 207,
-        "pr_count": 4852,
-        "star_fork_ratio": 8.32
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "id": "BitterSecurity/Decepticon",
-      "name": "Decepticon",
-      "owner": "BitterSecurity",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
-      "language": "Python",
-      "stars": 9847,
-      "forks": 1880,
-      "stars_today": 602,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 576,
-        "repo_age_days": 551,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 25,
-        "pr_count": 1139,
-        "star_fork_ratio": 5.24
-      },
-      "trending_days": 3,
-      "first_seen": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "id": "ruvnet/ruflo",
-      "name": "ruflo",
-      "owner": "ruvnet",
-      "url": "https://github.com/ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "ai_summary": "ruflo - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinat... 使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 83768,
-      "forks": 9882,
-      "stars_today": 470,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 5121,
-        "repo_age_days": 555,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 600,
-        "pr_count": 2802,
-        "star_fork_ratio": 8.48
+        "issue_count": 205,
+        "pr_count": 4869,
+        "star_fork_ratio": 8.25
       },
       "trending_days": 2,
-      "first_seen": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "PurpleDoubleD/locally-uncensored",
-      "name": "locally-uncensored",
-      "owner": "PurpleDoubleD",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "ai_summary": "locally-uncensored - The all-in-one local AI studio for your desktop: chat, image and video generatio... 使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 6225,
-      "forks": 944,
-      "stars_today": 463,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 85,
-      "security_details": {
-        "author_age_days": 493,
-        "repo_age_days": 259,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 42,
-        "pr_count": 58,
-        "star_fork_ratio": 6.59
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "id": "langbot-app/LangBot",
-      "name": "LangBot",
-      "owner": "langbot-app",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "ai_summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integ…",
-      "language": "Python",
-      "stars": 20552,
-      "forks": 1941,
-      "stars_today": 387,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 745,
-        "repo_age_days": 1463,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 73,
-        "pr_count": 1748,
-        "star_fork_ratio": 10.59
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "id": "unslothai/unsloth",
-      "name": "unsloth",
-      "owner": "unslothai",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "ai_summary": "unsloth - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 82826,
-      "forks": 7966,
-      "stars_today": 344,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 1120,
-        "repo_age_days": 1106,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 766,
-        "pr_count": 16421,
-        "star_fork_ratio": 10.4
-      },
-      "trending_days": 5,
-      "first_seen": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "id": "ethanplusai/sellbird",
-      "name": "sellbird",
-      "owner": "ethanplusai",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "ai_summary": "sellbird - Sellbird (formerly Harvey): the open-source outreach platform that runs on your ... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 9698,
-      "forks": 2003,
-      "stars_today": 241,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 65,
-      "security_details": {
-        "author_age_days": 358,
-        "repo_age_days": 272,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 149,
-        "pr_count": 330,
-        "star_fork_ratio": 4.84
-      },
-      "trending_days": 1,
       "first_seen": "2026-12-09T00:00:00.000Z"
     },
     {
@@ -221,9 +40,9 @@
       "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "ai_summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version…",
       "language": "CSS",
-      "stars": 9630,
-      "forks": 892,
-      "stars_today": 217,
+      "stars": 10940,
+      "forks": 1004,
+      "stars_today": 1193,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -231,15 +50,106 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 4843,
-        "repo_age_days": 757,
+        "author_age_days": 4844,
+        "repo_age_days": 758,
         "has_license": true,
         "has_readme": true,
         "issue_count": 18,
         "pr_count": 1,
-        "star_fork_ratio": 10.8
+        "star_fork_ratio": 10.9
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "PurpleDoubleD/locally-uncensored",
+      "name": "locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "ai_summary": "locally-uncensored - The all-in-one local AI studio for your desktop: chat, image and video generatio... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 7324,
+      "forks": 1045,
+      "stars_today": 1094,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 494,
+        "repo_age_days": 261,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 39,
+        "pr_count": 61,
+        "star_fork_ratio": 7.01
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "zed-industries/gpui",
+      "name": "gpui",
+      "owner": "zed-industries",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "ai_summary": "gpui - A GPU-accelerated, open-source UI framework for Rust that combines immediate and... 使用 Rust 开发。",
+      "language": "Rust",
+      "stars": 4483,
+      "forks": 144,
+      "stars_today": 918,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2119,
+        "repo_age_days": 1634,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 265,
+        "pr_count": 102,
+        "star_fork_ratio": 31.13
       },
       "trending_days": 1,
+      "first_seen": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "langbot-app/LangBot",
+      "name": "LangBot",
+      "owner": "langbot-app",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "ai_summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with Chat…",
+      "language": "Python",
+      "stars": 21698,
+      "forks": 2035,
+      "stars_today": 845,
+      "stars_this_week": 1119,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 746,
+        "repo_age_days": 1464,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 67,
+        "pr_count": 1769,
+        "star_fork_ratio": 10.66
+      },
+      "trending_days": 2,
       "first_seen": "2026-12-09T00:00:00.000Z"
     },
     {
@@ -250,9 +160,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "ai_summary": "context-mode - Free, local plugin that keeps tool output out of your coding agent's context win... 使用 JavaScript 开发。",
       "language": "JavaScript",
-      "stars": 35352,
-      "forks": 2438,
-      "stars_today": 175,
+      "stars": 35838,
+      "forks": 2451,
+      "stars_today": 438,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -262,45 +172,133 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 4758,
-        "repo_age_days": 289,
+        "author_age_days": 4759,
+        "repo_age_days": 290,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 12,
+        "issue_count": 13,
         "pr_count": 0,
-        "star_fork_ratio": 14.5
+        "star_fork_ratio": 14.62
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-09T00:00:00.000Z"
     },
     {
-      "id": "rancher/rancher",
-      "name": "rancher",
-      "owner": "rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "ai_summary": "rancher - Complete container management platform 使用 Go 开发。",
-      "language": "Go",
-      "stars": 26356,
-      "forks": 3277,
-      "stars_today": 168,
+      "id": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "ai_summary": "hermes-agent - The agent that grows with you 使用 Python 开发。",
+      "language": "Python",
+      "stars": 270199,
+      "forks": 61713,
+      "stars_today": 376,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1300,
+        "repo_age_days": 506,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 55264,
+        "pr_count": 122253,
+        "star_fork_ratio": 4.38
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "MiniMax-AI/minimax-code",
+      "name": "minimax-code",
+      "owner": "MiniMax-AI",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "ai_summary": "minimax-code - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 2971,
+      "forks": 390,
+      "stars_today": 200,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI"
       ],
-      "security_score": 100,
+      "security_score": 85,
       "security_details": {
-        "author_age_days": 4431,
-        "repo_age_days": 4415,
+        "author_age_days": 695,
+        "repo_age_days": 192,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 3435,
-        "pr_count": 20360,
-        "star_fork_ratio": 8.04
+        "issue_count": 222,
+        "pr_count": 209,
+        "star_fork_ratio": 7.62
       },
       "trending_days": 1,
-      "first_seen": "2026-12-09T00:00:00.000Z"
+      "first_seen": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 172615,
+      "forks": 11084,
+      "stars_today": 0,
+      "stars_this_week": 17969,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 1374,
+        "repo_age_days": 268,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 12745,
+        "pr_count": 44521,
+        "star_fork_ratio": 15.57
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "Niko1221/Strata",
+      "name": "Strata",
+      "owner": "Niko1221",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "ai_summary": "Strata - Big AI models on any consumer hardware: one-click install for Windows / Linux / ... 使用 C++ 开发。",
+      "language": "C++",
+      "stars": 59766,
+      "forks": 6906,
+      "stars_today": 0,
+      "stars_this_week": 8593,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 1986,
+        "repo_age_days": 77,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 2313,
+        "pr_count": 4497,
+        "star_fork_ratio": 8.65
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-10T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -308,8 +306,8 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "Skills": 6,
-      "Agent": 6,
+      "Skills": 5,
+      "Agent": 5,
       "AI": 8
     }
   }

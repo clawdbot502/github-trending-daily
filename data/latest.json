@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T00:08:32.847Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T02:47:51.715Z",
   "projects": [
     {
       "id": "twobirdsfly/Hentai-Park",
@@ -10,9 +10,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "ai_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…",
       "language": "TypeScript",
-      "stars": 11590,
-      "forks": 1497,
-      "stars_today": 1646,
+      "stars": 15302,
+      "forks": 1794,
+      "stars_today": 3377,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -21,47 +21,16 @@
       ],
       "security_score": 80,
       "security_details": {
-        "author_age_days": 1812,
-        "repo_age_days": 63,
+        "author_age_days": 1813,
+        "repo_age_days": 64,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 35,
-        "pr_count": 31,
-        "star_fork_ratio": 7.74
-      },
-      "trending_days": 2,
-      "first_seen": "2026-12-13T00:00:00.000Z"
-    },
-    {
-      "id": "DietrichGebert/ponytail",
-      "name": "ponytail",
-      "owner": "DietrichGebert",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "ai_summary": "ponytail - Makes your AI agent think like the laziest senior dev in the room. The best code... 使用 JavaScript 开发。",
-      "language": "JavaScript",
-      "stars": 211922,
-      "forks": 12774,
-      "stars_today": 1316,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 95,
-      "security_details": {
-        "author_age_days": 1273,
-        "repo_age_days": 184,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 360,
-        "pr_count": 1044,
-        "star_fork_ratio": 16.59
+        "issue_count": 17,
+        "pr_count": 36,
+        "star_fork_ratio": 8.53
       },
       "trending_days": 3,
-      "first_seen": "2026-12-12T00:00:00.000Z"
+      "first_seen": "2026-12-13T00:00:00.000Z"
     },
     {
       "id": "mksglu/context-mode",
@@ -71,10 +40,10 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "ai_summary": "context-mode - Free, local plugin that keeps tool output out of your coding agent's context win... 使用 JavaScript 开发。",
       "language": "JavaScript",
-      "stars": 39033,
-      "forks": 2781,
-      "stars_today": 1059,
-      "stars_this_week": 3596,
+      "stars": 40399,
+      "forks": 2674,
+      "stars_today": 1527,
+      "stars_this_week": 4998,
       "category": "hot",
       "tags": [
         "AI",
@@ -83,46 +52,74 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 4762,
-        "repo_age_days": 293,
+        "author_age_days": 4763,
+        "repo_age_days": 294,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 21,
+        "issue_count": 36,
         "pr_count": 0,
-        "star_fork_ratio": 14.04
+        "star_fork_ratio": 15.11
       },
-      "trending_days": 6,
+      "trending_days": 7,
       "first_seen": "2026-12-09T00:00:00.000Z"
     },
     {
-      "id": "cloudflare/security-audit-skill",
-      "name": "security-audit-skill",
-      "owner": "cloudflare",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "ai_summary": "security-audit-skill - A coding-agent skill for multi-phase security audits with independently verified... 使用 JavaScript 开发。",
-      "language": "JavaScript",
-      "stars": 87017,
-      "forks": 6381,
-      "stars_today": 820,
+      "id": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "owner": "heygen-com",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "ai_summary": "hyperframes - Open-source AI video editor: edit your own footage, or create and remake any vid... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 104518,
+      "forks": 9946,
+      "stars_today": 1514,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "Skills",
-        "Agent"
+        "AI"
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 6015,
-        "repo_age_days": 178,
+        "author_age_days": 2404,
+        "repo_age_days": 280,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 174,
-        "pr_count": 119,
-        "star_fork_ratio": 13.64
+        "issue_count": 296,
+        "pr_count": 9352,
+        "star_fork_ratio": 10.51
       },
-      "trending_days": 3,
-      "first_seen": "2026-12-12T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "name": "shannon",
+      "owner": "KeygraphHQ",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "ai_summary": "shannon - Shannon is an AI pentester for web applications and APIs. It analyzes your sourc... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 54121,
+      "forks": 6635,
+      "stars_today": 673,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 817,
+        "repo_age_days": 444,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 28,
+        "pr_count": 326,
+        "star_fork_ratio": 8.16
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "NousResearch/hermes-agent",
@@ -132,9 +129,9 @@
       "description": "The agent that grows with you",
       "ai_summary": "hermes-agent - The agent that grows with you 使用 Python 开发。",
       "language": "Python",
-      "stars": 271654,
-      "forks": 62431,
-      "stars_today": 576,
+      "stars": 272358,
+      "forks": 62456,
+      "stars_today": 671,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -143,15 +140,15 @@
       ],
       "security_score": 80,
       "security_details": {
-        "author_age_days": 1303,
-        "repo_age_days": 509,
+        "author_age_days": 1304,
+        "repo_age_days": 510,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 55926,
-        "pr_count": 123416,
-        "star_fork_ratio": 4.35
+        "issue_count": 56313,
+        "pr_count": 123893,
+        "star_fork_ratio": 4.36
       },
-      "trending_days": 2,
+      "trending_days": 3,
       "first_seen": "2026-12-13T00:00:00.000Z"
     },
     {
@@ -162,9 +159,9 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "ai_summary": "llmfit - Hundreds of models & providers. One command to find what runs on your hardware. 使用 Rust 开发。",
       "language": "Rust",
-      "stars": 40173,
-      "forks": 2755,
-      "stars_today": 202,
+      "stars": 40805,
+      "forks": 2937,
+      "stars_today": 547,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -172,16 +169,45 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 5490,
-        "repo_age_days": 301,
+        "author_age_days": 5491,
+        "repo_age_days": 302,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 82,
-        "pr_count": 1024,
-        "star_fork_ratio": 14.58
+        "issue_count": 87,
+        "pr_count": 1045,
+        "star_fork_ratio": 13.89
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "Alishahryar1/free-claude-code",
+      "name": "free-claude-code",
+      "owner": "Alishahryar1",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "ai_summary": "free-claude-code - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 80071,
+      "forks": 12464,
+      "stars_today": 496,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 3804,
+        "repo_age_days": 320,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 488,
+        "pr_count": 1202,
+        "star_fork_ratio": 6.42
       },
       "trending_days": 1,
-      "first_seen": "2026-12-14T00:00:00.000Z"
+      "first_seen": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "stablyai/orca",
@@ -191,54 +217,25 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 179623,
-      "forks": 11588,
+      "stars": 183286,
+      "forks": 11816,
       "stars_today": 0,
-      "stars_this_week": 19830,
+      "stars_this_week": 20076,
       "category": "hot",
       "tags": [
         "AI"
       ],
       "security_score": 95,
       "security_details": {
-        "author_age_days": 1377,
-        "repo_age_days": 271,
+        "author_age_days": 1378,
+        "repo_age_days": 272,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 12680,
-        "pr_count": 47207,
-        "star_fork_ratio": 15.5
+        "issue_count": 13368,
+        "pr_count": 48185,
+        "star_fork_ratio": 15.51
       },
-      "trending_days": 1,
-      "first_seen": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "id": "Niko1221/Strata",
-      "name": "Strata",
-      "owner": "Niko1221",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "ai_summary": "Strata - Big AI models on any consumer hardware: one-click install for Windows / Linux / ... 使用 C++ 开发。",
-      "language": "C++",
-      "stars": 62540,
-      "forks": 7049,
-      "stars_today": 0,
-      "stars_this_week": 9653,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 1989,
-        "repo_age_days": 80,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 2662,
-        "pr_count": 4744,
-        "star_fork_ratio": 8.87
-      },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-14T00:00:00.000Z"
     },
     {
@@ -249,10 +246,10 @@
       "description": "Hindsight: Agent Memory That Learns",
       "ai_summary": "hindsight - Hindsight: Agent Memory That Learns 使用 Python 开发。",
       "language": "Python",
-      "stars": 72558,
-      "forks": 9096,
+      "stars": 73305,
+      "forks": 9116,
       "stars_today": 0,
-      "stars_this_week": 7709,
+      "stars_this_week": 8313,
       "category": "hot",
       "tags": [
         "Skills",
@@ -260,46 +257,44 @@
       ],
       "security_score": 80,
       "security_details": {
-        "author_age_days": 330,
-        "repo_age_days": 409,
+        "author_age_days": 331,
+        "repo_age_days": 410,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 241,
-        "pr_count": 4874,
-        "star_fork_ratio": 7.98
+        "issue_count": 216,
+        "pr_count": 4920,
+        "star_fork_ratio": 8.04
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-14T00:00:00.000Z"
     },
     {
-      "id": "tt-a1i/archify",
-      "name": "archify",
-      "owner": "tt-a1i",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "ai_summary": "archify - Turn any idea, plan, or codebase into an interactive diagram or one-page answer:... 使用 JavaScript 开发。",
-      "language": "JavaScript",
-      "stars": 109640,
-      "forks": 7569,
+      "id": "Niko1221/Strata",
+      "name": "Strata",
+      "owner": "Niko1221",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "ai_summary": "Strata - Big AI models on any consumer hardware: one-click install for Windows / Linux / ... 使用 C++ 开发。",
+      "language": "C++",
+      "stars": 63597,
+      "forks": 7113,
       "stars_today": 0,
-      "stars_this_week": 5253,
+      "stars_this_week": 7858,
       "category": "hot",
       "tags": [
-        "AI",
-        "Skills",
-        "Agent"
+        "AI"
       ],
-      "security_score": 100,
+      "security_score": 90,
       "security_details": {
-        "author_age_days": 2702,
-        "repo_age_days": 242,
+        "author_age_days": 1990,
+        "repo_age_days": 81,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 391,
-        "pr_count": 1292,
-        "star_fork_ratio": 14.49
+        "issue_count": 2704,
+        "pr_count": 4809,
+        "star_fork_ratio": 8.94
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-14T00:00:00.000Z"
     }
   ],
@@ -308,10 +303,10 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "AI": 7,
+      "AI": 8,
       "内容创作": 1,
-      "Skills": 6,
-      "Agent": 6
+      "Skills": 3,
+      "Agent": 3
     }
   }
 }

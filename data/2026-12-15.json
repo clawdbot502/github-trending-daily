@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T02:47:51.715Z",
+  "projects": [
+    {
+      "id": "twobirdsfly/Hentai-Park",
+      "name": "Hentai-Park",
+      "owner": "twobirdsfly",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "ai_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…",
+      "language": "TypeScript",
+      "stars": 15302,
+      "forks": 1794,
+      "stars_today": 3377,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "内容创作"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1813,
+        "repo_age_days": 64,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 17,
+        "pr_count": 36,
+        "star_fork_ratio": 8.53
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "id": "mksglu/context-mode",
+      "name": "context-mode",
+      "owner": "mksglu",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "ai_summary": "context-mode - Free, local plugin that keeps tool output out of your coding agent's context win... 使用 JavaScript 开发。",
+      "language": "JavaScript",
+      "stars": 40399,
+      "forks": 2674,
+      "stars_today": 1527,
+      "stars_this_week": 4998,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 4763,
+        "repo_age_days": 294,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 36,
+        "pr_count": 0,
+        "star_fork_ratio": 15.11
+      },
+      "trending_days": 7,
+      "first_seen": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "owner": "heygen-com",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "ai_summary": "hyperframes - Open-source AI video editor: edit your own footage, or create and remake any vid... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 104518,
+      "forks": 9946,
+      "stars_today": 1514,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2404,
+        "repo_age_days": 280,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 296,
+        "pr_count": 9352,
+        "star_fork_ratio": 10.51
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "name": "shannon",
+      "owner": "KeygraphHQ",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "ai_summary": "shannon - Shannon is an AI pentester for web applications and APIs. It analyzes your sourc... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 54121,
+      "forks": 6635,
+      "stars_today": 673,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 817,
+        "repo_age_days": 444,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 28,
+        "pr_count": 326,
+        "star_fork_ratio": 8.16
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "ai_summary": "hermes-agent - The agent that grows with you 使用 Python 开发。",
+      "language": "Python",
+      "stars": 272358,
+      "forks": 62456,
+      "stars_today": 671,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1304,
+        "repo_age_days": 510,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 56313,
+        "pr_count": 123893,
+        "star_fork_ratio": 4.36
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "name": "llmfit",
+      "owner": "AlexsJones",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "ai_summary": "llmfit - Hundreds of models & providers. One command to find what runs on your hardware. 使用 Rust 开发。",
+      "language": "Rust",
+      "stars": 40805,
+      "forks": 2937,
+      "stars_today": 547,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 5491,
+        "repo_age_days": 302,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 87,
+        "pr_count": 1045,
+        "star_fork_ratio": 13.89
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "Alishahryar1/free-claude-code",
+      "name": "free-claude-code",
+      "owner": "Alishahryar1",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "ai_summary": "free-claude-code - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 80071,
+      "forks": 12464,
+      "stars_today": 496,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 3804,
+        "repo_age_days": 320,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 488,
+        "pr_count": 1202,
+        "star_fork_ratio": 6.42
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 183286,
+      "forks": 11816,
+      "stars_today": 0,
+      "stars_this_week": 20076,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 1378,
+        "repo_age_days": 272,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 13368,
+        "pr_count": 48185,
+        "star_fork_ratio": 15.51
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "name": "hindsight",
+      "owner": "hindsightai",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "ai_summary": "hindsight - Hindsight: Agent Memory That Learns 使用 Python 开发。",
+      "language": "Python",
+      "stars": 73305,
+      "forks": 9116,
+      "stars_today": 0,
+      "stars_this_week": 8313,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 331,
+        "repo_age_days": 410,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 216,
+        "pr_count": 4920,
+        "star_fork_ratio": 8.04
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "Niko1221/Strata",
+      "name": "Strata",
+      "owner": "Niko1221",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "ai_summary": "Strata - Big AI models on any consumer hardware: one-click install for Windows / Linux / ... 使用 C++ 开发。",
+      "language": "C++",
+      "stars": 63597,
+      "forks": 7113,
+      "stars_today": 0,
+      "stars_this_week": 7858,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 1990,
+        "repo_age_days": 81,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 2704,
+        "pr_count": 4809,
+        "star_fork_ratio": 8.94
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "total": 10,
+    "hot": 10,
+    "gem": 0,
+    "by_tag": {
+      "AI": 8,
+      "内容创作": 1,
+      "Skills": 3,
+      "Agent": 3
+    }
+  }
+}

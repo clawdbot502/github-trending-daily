@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T02:40:10.075Z",
+  "projects": [
+    {
+      "id": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "owner": "heygen-com",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "ai_summary": "hyperframes - Open-source AI video editor: edit your own footage, or create and remake any vid... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 106908,
+      "forks": 10094,
+      "stars_today": 3193,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2405,
+        "repo_age_days": 281,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 317,
+        "pr_count": 9409,
+        "star_fork_ratio": 10.59
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "twobirdsfly/Hentai-Park",
+      "name": "Hentai-Park",
+      "owner": "twobirdsfly",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "ai_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…",
+      "language": "TypeScript",
+      "stars": 17478,
+      "forks": 2038,
+      "stars_today": 2654,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "内容创作"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1814,
+        "repo_age_days": 65,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 36,
+        "pr_count": 40,
+        "star_fork_ratio": 8.58
+      },
+      "trending_days": 4,
+      "first_seen": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
+      "language": "Python",
+      "stars": 16265,
+      "forks": 2899,
+      "stars_today": 1685,
+      "stars_this_week": 5745,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 582,
+        "repo_age_days": 557,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 50,
+        "pr_count": 1210,
+        "star_fork_ratio": 5.61
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "mksglu/context-mode",
+      "name": "context-mode",
+      "owner": "mksglu",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "ai_summary": "context-mode - Free, local plugin that keeps tool output out of your coding agent's context win... 使用 JavaScript 开发。",
+      "language": "JavaScript",
+      "stars": 41249,
+      "forks": 2730,
+      "stars_today": 968,
+      "stars_this_week": 5826,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 4764,
+        "repo_age_days": 295,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 53,
+        "pr_count": 0,
+        "star_fork_ratio": 15.11
+      },
+      "trending_days": 8,
+      "first_seen": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "skills",
+      "owner": "mattpocock",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
+      "language": "Shell",
+      "stars": 348403,
+      "forks": 29590,
+      "stars_today": 953,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 3514,
+        "repo_age_days": 315,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 228,
+        "pr_count": 278,
+        "star_fork_ratio": 11.77
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "ai_summary": "hermes-agent - The agent that grows with you 使用 Python 开发。",
+      "language": "Python",
+      "stars": 273069,
+      "forks": 62573,
+      "stars_today": 672,
+      "stars_this_week": 3788,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1305,
+        "repo_age_days": 511,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 56513,
+        "pr_count": 124334,
+        "star_fork_ratio": 4.36
+      },
+      "trending_days": 4,
+      "first_seen": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "id": "obra/superpowers",
+      "name": "superpowers",
+      "owner": "obra",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "ai_summary": "superpowers - An agentic skills framework & software development methodology that works. 使用 Shell 开发。",
+      "language": "Shell",
+      "stars": 338580,
+      "forks": 30209,
+      "stars_today": 588,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 6549,
+        "repo_age_days": 432,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 242,
+        "pr_count": 1429,
+        "star_fork_ratio": 11.21
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "openai/plugins",
+      "name": "plugins",
+      "owner": "openai",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "ai_summary": "plugins - OpenAI Plugins 使用 JavaScript 开发。",
+      "language": "JavaScript",
+      "stars": 9263,
+      "forks": 1196,
+      "stars_today": 106,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 4091,
+        "repo_age_days": 286,
+        "has_license": false,
+        "has_readme": true,
+        "issue_count": 73,
+        "pr_count": 449,
+        "star_fork_ratio": 7.74
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 186312,
+      "forks": 11990,
+      "stars_today": 0,
+      "stars_this_week": 19879,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 1379,
+        "repo_age_days": 273,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 13516,
+        "pr_count": 49050,
+        "star_fork_ratio": 15.54
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "name": "hindsight",
+      "owner": "hindsightai",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "ai_summary": "hindsight - Hindsight: Agent Memory That Learns 使用 Python 开发。",
+      "language": "Python",
+      "stars": 73725,
+      "forks": 9139,
+      "stars_today": 0,
+      "stars_this_week": 8856,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 332,
+        "repo_age_days": 411,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 189,
+        "pr_count": 4947,
+        "star_fork_ratio": 8.07
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "total": 10,
+    "hot": 10,
+    "gem": 0,
+    "by_tag": {
+      "AI": 6,
+      "内容创作": 1,
+      "Skills": 6,
+      "Agent": 6
+    }
+  }
+}

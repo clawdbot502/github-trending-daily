@@ -1,98 +1,7 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:25:31.583Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:47:54.123Z",
   "projects": [
-    {
-      "id": "mattpocock/skills",
-      "name": "skills",
-      "owner": "mattpocock",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
-      "language": "Shell",
-      "stars": 351554,
-      "forks": 29807,
-      "stars_today": 1242,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 3517,
-        "repo_age_days": 318,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 232,
-        "pr_count": 285,
-        "star_fork_ratio": 11.79
-      },
-      "trending_days": 3,
-      "first_seen": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "shanraisshan/claude-code-best-practice",
-      "name": "claude-code-best-practice",
-      "owner": "shanraisshan",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "ai_summary": "claude-code-best-practice - from vibe coding to agentic engineering - practice makes claude perfect 使用 HTML 开发。",
-      "language": "HTML",
-      "stars": 73120,
-      "forks": 7123,
-      "stars_today": 1179,
-      "stars_this_week": 2256,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 4280,
-        "repo_age_days": 412,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 74,
-        "pr_count": 261,
-        "star_fork_ratio": 10.27
-      },
-      "trending_days": 2,
-      "first_seen": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "id": "openai/plugins",
-      "name": "plugins",
-      "owner": "openai",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "ai_summary": "plugins - OpenAI Plugins 使用 JavaScript 开发。",
-      "language": "JavaScript",
-      "stars": 11810,
-      "forks": 1391,
-      "stars_today": 1117,
-      "stars_this_week": 2209,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 4093,
-        "repo_age_days": 288,
-        "has_license": false,
-        "has_readme": true,
-        "issue_count": 111,
-        "pr_count": 492,
-        "star_fork_ratio": 8.49
-      },
-      "trending_days": 3,
-      "first_seen": "2026-12-16T00:00:00.000Z"
-    },
     {
       "id": "Leonxlnx/cinetic",
       "name": "cinetic",
@@ -101,57 +10,118 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "ai_summary": "cinetic - Cinematic launch films and motion design from code, directed by your coding agen... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 3393,
-      "forks": 240,
-      "stars_today": 812,
-      "stars_this_week": 1093,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 80,
-      "security_details": {
-        "author_age_days": 533,
-        "repo_age_days": 80,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 10,
-        "pr_count": 20,
-        "star_fork_ratio": 14.14
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "obra/superpowers",
-      "name": "superpowers",
-      "owner": "obra",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "ai_summary": "superpowers - An agentic skills framework & software development methodology that works. 使用 Shell 开发。",
-      "language": "Shell",
-      "stars": 340162,
-      "forks": 30282,
-      "stars_today": 715,
+      "stars": 4659,
+      "forks": 305,
+      "stars_today": 1319,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "Skills",
         "Agent"
       ],
-      "security_score": 100,
+      "security_score": 90,
       "security_details": {
-        "author_age_days": 6551,
-        "repo_age_days": 434,
+        "author_age_days": 534,
+        "repo_age_days": 81,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 240,
-        "pr_count": 1436,
-        "star_fork_ratio": 11.23
+        "issue_count": 13,
+        "pr_count": 23,
+        "star_fork_ratio": 15.28
       },
-      "trending_days": 3,
+      "trending_days": 2,
+      "first_seen": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "skills",
+      "owner": "mattpocock",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
+      "language": "Shell",
+      "stars": 352607,
+      "forks": 29906,
+      "stars_today": 1170,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 3518,
+        "repo_age_days": 319,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 227,
+        "pr_count": 285,
+        "star_fork_ratio": 11.79
+      },
+      "trending_days": 4,
       "first_seen": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "0x4m4/hexstrike-ai",
+      "name": "hexstrike-ai",
+      "owner": "0x4m4",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "ai_summary": "hexstrike-ai - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, G... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 15426,
+      "forks": 3244,
+      "stars_today": 654,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1384,
+        "repo_age_days": 526,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 138,
+        "pr_count": 104,
+        "star_fork_ratio": 4.76
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "ai_summary": "anarlog - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite... 使用 Rust 开发。",
+      "language": "Rust",
+      "stars": 10838,
+      "forks": 893,
+      "stars_today": 598,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1214,
+        "repo_age_days": 740,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 24,
+        "pr_count": 7665,
+        "star_fork_ratio": 12.14
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-19T00:00:00.000Z"
     },
     {
       "id": "google-gemini/gemini-skills",
@@ -161,10 +131,10 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "ai_summary": "gemini-skills - Skills for the Gemini API, SDK and model/agent interactions 使用 Python 开发。",
       "language": "Python",
-      "stars": 6353,
-      "forks": 661,
-      "stars_today": 711,
-      "stars_this_week": 0,
+      "stars": 6821,
+      "forks": 692,
+      "stars_today": 464,
+      "stars_this_week": 1173,
       "category": "hot",
       "tags": [
         "Skills",
@@ -172,57 +142,28 @@
       ],
       "security_score": 85,
       "security_details": {
-        "author_age_days": 1022,
-        "repo_age_days": 315,
+        "author_age_days": 1023,
+        "repo_age_days": 316,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 23,
-        "pr_count": 97,
-        "star_fork_ratio": 9.61
+        "issue_count": 25,
+        "pr_count": 100,
+        "star_fork_ratio": 9.86
       },
-      "trending_days": 2,
+      "trending_days": 3,
       "first_seen": "2026-12-17T00:00:00.000Z"
     },
     {
-      "id": "aquasecurity/trivy",
-      "name": "trivy",
-      "owner": "aquasecurity",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "ai_summary": "trivy - Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes... 使用 Go 开发。",
-      "language": "Go",
-      "stars": 40987,
-      "forks": 1085,
-      "stars_today": 320,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 4212,
-        "repo_age_days": 2808,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 382,
-        "pr_count": 5353,
-        "star_fork_ratio": 37.78
-      },
-      "trending_days": 2,
-      "first_seen": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "id": "unitycatalog/unitycatalog",
-      "name": "unitycatalog",
-      "owner": "unitycatalog",
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "description": "Open, Multi-modal Catalog for Data & AI",
-      "ai_summary": "unitycatalog - Open, Multi-modal Catalog for Data & AI 使用 Java 开发。",
-      "language": "Java",
-      "stars": 3816,
-      "forks": 745,
-      "stars_today": 137,
+      "id": "NVIDIA/physicsnemo",
+      "name": "physicsnemo",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "ai_summary": "physicsnemo - PhysicsNeMo is an open-source framework for researching, implementing, training,... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 3962,
+      "forks": 903,
+      "stars_today": 305,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -230,45 +171,45 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 925,
-        "repo_age_days": 917,
+        "author_age_days": 5335,
+        "repo_age_days": 1422,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 555,
-        "pr_count": 2003,
-        "star_fork_ratio": 5.12
+        "issue_count": 156,
+        "pr_count": 1889,
+        "star_fork_ratio": 4.39
       },
       "trending_days": 1,
-      "first_seen": "2026-12-18T00:00:00.000Z"
+      "first_seen": "2026-12-19T00:00:00.000Z"
     },
     {
-      "id": "vllm-project/vllm-ascend",
-      "name": "vllm-ascend",
-      "owner": "vllm-project",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "ai_summary": "vllm-ascend - Community maintained hardware plugin for vLLM on Huawei Ascend 使用 Python 开发。",
-      "language": "Python",
-      "stars": 3472,
-      "forks": 3079,
-      "stars_today": 136,
+      "id": "seemoo-lab/openhaystack",
+      "name": "openhaystack",
+      "owner": "seemoo-lab",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "ai_summary": "openhaystack - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth dev... 使用 Swift 开发。",
+      "language": "Swift",
+      "stars": 14749,
+      "forks": 744,
+      "stars_today": 245,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI"
       ],
-      "security_score": 80,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 1278,
-        "repo_age_days": 688,
+        "author_age_days": 4624,
+        "repo_age_days": 2125,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 5785,
-        "pr_count": 21201,
-        "star_fork_ratio": 1.13
+        "issue_count": 146,
+        "pr_count": 51,
+        "star_fork_ratio": 19.82
       },
       "trending_days": 1,
-      "first_seen": "2026-12-18T00:00:00.000Z"
+      "first_seen": "2026-12-19T00:00:00.000Z"
     },
     {
       "id": "stablyai/orca",
@@ -278,26 +219,86 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 193727,
-      "forks": 12519,
+      "stars": 195672,
+      "forks": 12667,
       "stars_today": 0,
-      "stars_this_week": 19640,
+      "stars_this_week": 19242,
       "category": "hot",
       "tags": [
         "AI"
       ],
       "security_score": 95,
       "security_details": {
-        "author_age_days": 1381,
-        "repo_age_days": 276,
+        "author_age_days": 1382,
+        "repo_age_days": 277,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 14384,
-        "pr_count": 50577,
-        "star_fork_ratio": 15.47
+        "issue_count": 14648,
+        "pr_count": 51118,
+        "star_fork_ratio": 15.45
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "twobirdsfly/Hentai-Park",
+      "name": "Hentai-Park",
+      "owner": "twobirdsfly",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "ai_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…",
+      "language": "TypeScript",
+      "stars": 20221,
+      "forks": 2056,
+      "stars_today": 0,
+      "stars_this_week": 12361,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "内容创作"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1818,
+        "repo_age_days": 69,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 38,
+        "pr_count": 60,
+        "star_fork_ratio": 9.84
       },
       "trending_days": 1,
-      "first_seen": "2026-12-18T00:00:00.000Z"
+      "first_seen": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
+      "language": "Python",
+      "stars": 20282,
+      "forks": 3404,
+      "stars_today": 0,
+      "stars_this_week": 8898,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 586,
+        "repo_age_days": 560,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 86,
+        "pr_count": 1441,
+        "star_fork_ratio": 5.96
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-19T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -305,9 +306,10 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "AI": 7,
       "Skills": 5,
-      "Agent": 5
+      "Agent": 5,
+      "AI": 7,
+      "内容创作": 1
     }
   }
 }

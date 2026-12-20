@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T12:47:54.123Z",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T12:54:00.684Z",
   "projects": [
     {
       "id": "Leonxlnx/cinetic",
@@ -10,9 +10,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "ai_summary": "cinetic - Cinematic launch films and motion design from code, directed by your coding agen... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 4659,
-      "forks": 305,
-      "stars_today": 1319,
+      "stars": 6068,
+      "forks": 395,
+      "stars_today": 1368,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -21,15 +21,15 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 534,
-        "repo_age_days": 81,
+        "author_age_days": 535,
+        "repo_age_days": 82,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 13,
-        "pr_count": 23,
-        "star_fork_ratio": 15.28
+        "issue_count": 17,
+        "pr_count": 27,
+        "star_fork_ratio": 15.36
       },
-      "trending_days": 2,
+      "trending_days": 3,
       "first_seen": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -40,9 +40,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
       "language": "Shell",
-      "stars": 352607,
-      "forks": 29906,
-      "stars_today": 1170,
+      "stars": 353492,
+      "forks": 29958,
+      "stars_today": 937,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -52,16 +52,47 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 3518,
-        "repo_age_days": 319,
+        "author_age_days": 3519,
+        "repo_age_days": 320,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 227,
-        "pr_count": 285,
-        "star_fork_ratio": 11.79
+        "issue_count": 230,
+        "pr_count": 286,
+        "star_fork_ratio": 11.8
       },
-      "trending_days": 4,
+      "trending_days": 5,
       "first_seen": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "name": "Vibe-Trading",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "ai_summary": "Vibe-Trading - \"Vibe-Trading: Your Personal Trading Agent\" 使用 Python 开发。",
+      "language": "Python",
+      "stars": 40988,
+      "forks": 6603,
+      "stars_today": 660,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "金融",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 1497,
+        "repo_age_days": 263,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 31,
+        "pr_count": 1706,
+        "star_fork_ratio": 6.21
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-20T00:00:00.000Z"
     },
     {
       "id": "0x4m4/hexstrike-ai",
@@ -71,9 +102,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "ai_summary": "hexstrike-ai - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, G... 使用 Python 开发。",
       "language": "Python",
-      "stars": 15426,
-      "forks": 3244,
-      "stars_today": 654,
+      "stars": 16051,
+      "forks": 3294,
+      "stars_today": 632,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -83,45 +114,47 @@
       ],
       "security_score": 80,
       "security_details": {
-        "author_age_days": 1384,
-        "repo_age_days": 526,
+        "author_age_days": 1385,
+        "repo_age_days": 527,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 138,
+        "issue_count": 139,
         "pr_count": 104,
-        "star_fork_ratio": 4.76
+        "star_fork_ratio": 4.87
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-19T00:00:00.000Z"
     },
     {
-      "id": "fastrepl/anarlog",
-      "name": "anarlog",
-      "owner": "fastrepl",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "ai_summary": "anarlog - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite... 使用 Rust 开发。",
-      "language": "Rust",
-      "stars": 10838,
-      "forks": 893,
-      "stars_today": 598,
+      "id": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "owner": "sickn33",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "ai_summary": "agentic-awesome-skills - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 52460,
+      "forks": 7620,
+      "stars_today": 613,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "AI"
+        "AI",
+        "Skills",
+        "Agent"
       ],
-      "security_score": 100,
+      "security_score": 85,
       "security_details": {
-        "author_age_days": 1214,
-        "repo_age_days": 740,
+        "author_age_days": 804,
+        "repo_age_days": 339,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 24,
-        "pr_count": 7665,
-        "star_fork_ratio": 12.14
+        "issue_count": 17,
+        "pr_count": 3022,
+        "star_fork_ratio": 6.88
       },
       "trending_days": 1,
-      "first_seen": "2026-12-19T00:00:00.000Z"
+      "first_seen": "2026-12-20T00:00:00.000Z"
     },
     {
       "id": "google-gemini/gemini-skills",
@@ -131,55 +164,55 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "ai_summary": "gemini-skills - Skills for the Gemini API, SDK and model/agent interactions 使用 Python 开发。",
       "language": "Python",
-      "stars": 6821,
-      "forks": 692,
-      "stars_today": 464,
-      "stars_this_week": 1173,
+      "stars": 7362,
+      "forks": 734,
+      "stars_today": 564,
+      "stars_this_week": 1508,
       "category": "hot",
       "tags": [
         "Skills",
         "Agent"
       ],
-      "security_score": 85,
+      "security_score": 95,
       "security_details": {
-        "author_age_days": 1023,
-        "repo_age_days": 316,
+        "author_age_days": 1024,
+        "repo_age_days": 317,
         "has_license": true,
         "has_readme": true,
         "issue_count": 25,
-        "pr_count": 100,
-        "star_fork_ratio": 9.86
+        "pr_count": 101,
+        "star_fork_ratio": 10.03
       },
-      "trending_days": 3,
+      "trending_days": 4,
       "first_seen": "2026-12-17T00:00:00.000Z"
     },
     {
-      "id": "NVIDIA/physicsnemo",
-      "name": "physicsnemo",
-      "owner": "NVIDIA",
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "ai_summary": "physicsnemo - PhysicsNeMo is an open-source framework for researching, implementing, training,... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 3962,
-      "forks": 903,
-      "stars_today": 305,
+      "id": "fastrepl/anarlog",
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "ai_summary": "anarlog - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite... 使用 Rust 开发。",
+      "language": "Rust",
+      "stars": 11366,
+      "forks": 916,
+      "stars_today": 532,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI"
       ],
-      "security_score": 90,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 5335,
-        "repo_age_days": 1422,
+        "author_age_days": 1215,
+        "repo_age_days": 741,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 156,
-        "pr_count": 1889,
-        "star_fork_ratio": 4.39
+        "issue_count": 19,
+        "pr_count": 7699,
+        "star_fork_ratio": 12.41
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-19T00:00:00.000Z"
     },
     {
@@ -190,9 +223,9 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "ai_summary": "openhaystack - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth dev... 使用 Swift 开发。",
       "language": "Swift",
-      "stars": 14749,
-      "forks": 744,
-      "stars_today": 245,
+      "stars": 15193,
+      "forks": 778,
+      "stars_today": 445,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -200,105 +233,76 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 4624,
-        "repo_age_days": 2125,
+        "author_age_days": 4625,
+        "repo_age_days": 2126,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 146,
-        "pr_count": 51,
-        "star_fork_ratio": 19.82
+        "issue_count": 147,
+        "pr_count": 52,
+        "star_fork_ratio": 19.53
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-19T00:00:00.000Z"
     },
     {
-      "id": "stablyai/orca",
-      "name": "orca",
-      "owner": "stablyai",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 195672,
-      "forks": 12667,
-      "stars_today": 0,
-      "stars_this_week": 19242,
+      "id": "NVIDIA/physicsnemo",
+      "name": "physicsnemo",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "ai_summary": "physicsnemo - PhysicsNeMo is an open-source framework for researching, implementing, training,... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 4280,
+      "forks": 915,
+      "stars_today": 326,
+      "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI"
       ],
-      "security_score": 95,
+      "security_score": 90,
       "security_details": {
-        "author_age_days": 1382,
-        "repo_age_days": 277,
+        "author_age_days": 5336,
+        "repo_age_days": 1423,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 14648,
-        "pr_count": 51118,
-        "star_fork_ratio": 15.45
+        "issue_count": 160,
+        "pr_count": 1892,
+        "star_fork_ratio": 4.68
       },
       "trending_days": 2,
-      "first_seen": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "twobirdsfly/Hentai-Park",
-      "name": "Hentai-Park",
-      "owner": "twobirdsfly",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "ai_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…",
-      "language": "TypeScript",
-      "stars": 20221,
-      "forks": 2056,
-      "stars_today": 0,
-      "stars_this_week": 12361,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "内容创作"
-      ],
-      "security_score": 80,
-      "security_details": {
-        "author_age_days": 1818,
-        "repo_age_days": 69,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 38,
-        "pr_count": 60,
-        "star_fork_ratio": 9.84
-      },
-      "trending_days": 1,
       "first_seen": "2026-12-19T00:00:00.000Z"
     },
     {
-      "id": "BitterSecurity/Decepticon",
-      "name": "Decepticon",
-      "owner": "BitterSecurity",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
-      "language": "Python",
-      "stars": 20282,
-      "forks": 3404,
-      "stars_today": 0,
-      "stars_this_week": 8898,
+      "id": "HiveForensics-AI/knolo-core",
+      "name": "knolo-core",
+      "owner": "HiveForensics-AI",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "ai_summary": "knolo-core - The open framework AI agents use to share knowledge with one another. Pack knowl... 使用 JavaScript 开发。",
+      "language": "JavaScript",
+      "stars": 609,
+      "forks": 297,
+      "stars_today": 326,
+      "stars_this_week": 0,
       "category": "hot",
       "tags": [
+        "AI",
         "Skills",
         "Agent"
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 586,
-        "repo_age_days": 560,
+        "author_age_days": 2647,
+        "repo_age_days": 482,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 86,
-        "pr_count": 1441,
-        "star_fork_ratio": 5.96
+        "issue_count": 1133,
+        "pr_count": 1929,
+        "star_fork_ratio": 2.05
       },
       "trending_days": 1,
-      "first_seen": "2026-12-19T00:00:00.000Z"
+      "first_seen": "2026-12-20T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -306,10 +310,10 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "Skills": 5,
-      "Agent": 5,
+      "Skills": 7,
+      "Agent": 7,
       "AI": 7,
-      "内容创作": 1
+      "金融": 1
     }
   }
 }

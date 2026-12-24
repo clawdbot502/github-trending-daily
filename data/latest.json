@@ -1,7 +1,36 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:23:59.506Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:24:57.377Z",
   "projects": [
+    {
+      "id": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "ai_summary": "orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 210005,
+      "forks": 13638,
+      "stars_today": 3007,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 1387,
+        "repo_age_days": 282,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 14468,
+        "pr_count": 55345,
+        "star_fork_ratio": 15.4
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-24T00:00:00.000Z"
+    },
     {
       "id": "NVIDIA/NOCA",
       "name": "NOCA",
@@ -10,9 +39,9 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "ai_summary": "NOCA - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro... 使用 Python 开发。",
       "language": "Python",
-      "stars": 10349,
-      "forks": 863,
-      "stars_today": 2976,
+      "stars": 11837,
+      "forks": 983,
+      "stars_today": 1654,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -21,46 +50,16 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 5339,
-        "repo_age_days": 154,
+        "author_age_days": 5340,
+        "repo_age_days": 155,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 91,
+        "issue_count": 102,
         "pr_count": 77,
-        "star_fork_ratio": 11.99
+        "star_fork_ratio": 12.04
       },
-      "trending_days": 2,
+      "trending_days": 3,
       "first_seen": "2026-12-22T00:00:00.000Z"
-    },
-    {
-      "id": "Leonxlnx/cinetic",
-      "name": "cinetic",
-      "owner": "Leonxlnx",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "ai_summary": "cinetic - Cinematic launch films and motion design from code, directed by your coding agen... 使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 11173,
-      "forks": 686,
-      "stars_today": 1287,
-      "stars_this_week": 8028,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 538,
-        "repo_age_days": 85,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 59,
-        "pr_count": 66,
-        "star_fork_ratio": 16.29
-      },
-      "trending_days": 6,
-      "first_seen": "2026-12-18T00:00:00.000Z"
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -70,9 +69,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "ai_summary": "ui-ux-pro-max-skill - An AI skill that provides design intelligence for building professional UI/UX ac... 使用 Python 开发。",
       "language": "Python",
-      "stars": 168068,
-      "forks": 17566,
-      "stars_today": 1255,
+      "stars": 169341,
+      "forks": 17662,
+      "stars_today": 1267,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -81,88 +80,115 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 388,
-        "repo_age_days": 388,
+        "author_age_days": 389,
+        "repo_age_days": 389,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 112,
-        "pr_count": 472,
-        "star_fork_ratio": 9.57
+        "issue_count": 134,
+        "pr_count": 499,
+        "star_fork_ratio": 9.59
       },
-      "trending_days": 2,
+      "trending_days": 3,
       "first_seen": "2026-12-22T00:00:00.000Z"
     },
     {
-      "id": "HKUDS/Vibe-Trading",
-      "name": "Vibe-Trading",
-      "owner": "HKUDS",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "ai_summary": "Vibe-Trading - \"Vibe-Trading: Your Personal Trading Agent\" 使用 Python 开发。",
-      "language": "Python",
-      "stars": 42881,
-      "forks": 6780,
-      "stars_today": 744,
-      "stars_this_week": 2103,
+      "id": "pingdotgg/t3code",
+      "name": "t3code",
+      "owner": "pingdotgg",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "ai_summary": "t3code - The best way to control Claude Code, Codex and more from any computer or phone 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 110465,
+      "forks": 18284,
+      "stars_today": 1050,
+      "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "金融",
-        "Skills",
-        "Agent"
+        "AI"
       ],
-      "security_score": 85,
+      "security_score": 95,
       "security_details": {
-        "author_age_days": 1500,
-        "repo_age_days": 266,
+        "author_age_days": 1953,
+        "repo_age_days": 318,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 94,
-        "pr_count": 1741,
-        "star_fork_ratio": 6.32
+        "issue_count": 2493,
+        "pr_count": 43192,
+        "star_fork_ratio": 6.04
       },
-      "trending_days": 4,
-      "first_seen": "2026-12-20T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-24T00:00:00.000Z"
     },
     {
-      "id": "fastrepl/anarlog",
-      "name": "anarlog",
-      "owner": "fastrepl",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "ai_summary": "anarlog - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite... 使用 Rust 开发。",
-      "language": "Rust",
-      "stars": 13612,
-      "forks": 1022,
-      "stars_today": 648,
-      "stars_this_week": 2823,
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "ai_summary": "reverse-api-engineer - Reverse engineer any website into a typed API client. Works with Claude Code, Co... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 9441,
+      "forks": 899,
+      "stars_today": 851,
+      "stars_this_week": 2748,
       "category": "hot",
       "tags": [
         "AI"
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 1218,
-        "repo_age_days": 744,
+        "author_age_days": 1896,
+        "repo_age_days": 366,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 56,
-        "pr_count": 7848,
-        "star_fork_ratio": 13.32
+        "issue_count": 8,
+        "pr_count": 209,
+        "star_fork_ratio": 10.5
       },
-      "trending_days": 5,
-      "first_seen": "2026-12-19T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-24T00:00:00.000Z"
     },
     {
-      "id": "MengTo/Skills",
-      "name": "Skills",
-      "owner": "MengTo",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "ai_summary": "Skills - Agent skills for designers and builders using Codex, Claude, Cursor, and other A... 使用 HTML 开发。",
-      "language": "HTML",
-      "stars": 13469,
-      "forks": 1408,
-      "stars_today": 571,
+      "id": "google-gemini/demolab",
+      "name": "demolab",
+      "owner": "google-gemini",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "ai_summary": "demolab - Skills, prompts, and scripts used to build and reproduce Gemini model demos 使用 JavaScript 开发。",
+      "language": "JavaScript",
+      "stars": 9063,
+      "forks": 576,
+      "stars_today": 550,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1028,
+        "repo_age_days": 65,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 9,
+        "pr_count": 11,
+        "star_fork_ratio": 15.73
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "name": "open-code-review",
+      "owner": "alibaba",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "ai_summary": "open-code-review - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c... 使用 Go 开发。",
+      "language": "Go",
+      "stars": 60670,
+      "forks": 4694,
+      "stars_today": 440,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -170,49 +196,47 @@
         "Skills",
         "Agent"
       ],
-      "security_score": 90,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 5572,
-        "repo_age_days": 323,
+        "author_age_days": 5278,
+        "repo_age_days": 220,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 24,
-        "pr_count": 16,
-        "star_fork_ratio": 9.57
+        "issue_count": 308,
+        "pr_count": 1542,
+        "star_fork_ratio": 12.93
       },
-      "trending_days": 3,
-      "first_seen": "2026-12-21T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-24T00:00:00.000Z"
     },
     {
-      "id": "sickn33/agentic-awesome-skills",
-      "name": "agentic-awesome-skills",
-      "owner": "sickn33",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "ai_summary": "agentic-awesome-skills - 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 54571,
-      "forks": 7800,
-      "stars_today": 539,
-      "stars_this_week": 2515,
+      "id": "anthropics/sandbox-runtime",
+      "name": "sandbox-runtime",
+      "owner": "anthropics",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "ai_summary": "sandbox-runtime - A lightweight sandboxing tool for enforcing filesystem and network restrictions ... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 8174,
+      "forks": 745,
+      "stars_today": 429,
+      "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "AI",
-        "Skills",
-        "Agent"
+        "AI"
       ],
-      "security_score": 85,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 807,
-        "repo_age_days": 342,
+        "author_age_days": 2195,
+        "repo_age_days": 430,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 25,
-        "pr_count": 3131,
-        "star_fork_ratio": 7
+        "issue_count": 424,
+        "pr_count": 707,
+        "star_fork_ratio": 10.97
       },
-      "trending_days": 4,
-      "first_seen": "2026-12-20T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-24T00:00:00.000Z"
     },
     {
       "id": "earendil-works/pi",
@@ -222,9 +246,9 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "ai_summary": "pi - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 128829,
-      "forks": 16747,
-      "stars_today": 534,
+      "stars": 129220,
+      "forks": 16796,
+      "stars_today": 424,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -234,75 +258,46 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 615,
-        "repo_age_days": 501,
+        "author_age_days": 616,
+        "repo_age_days": 502,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 341,
-        "pr_count": 4262,
+        "issue_count": 340,
+        "pr_count": 4270,
         "star_fork_ratio": 7.69
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-23T00:00:00.000Z"
     },
     {
-      "id": "NVIDIA/garak",
-      "name": "garak",
-      "owner": "NVIDIA",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "ai_summary": "garak - the LLM vulnerability scanner 使用 Python 开发。",
+      "id": "anthropics/skills",
+      "name": "skills",
+      "owner": "anthropics",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "ai_summary": "skills - Public repository for Agent Skills 使用 Python 开发。",
       "language": "Python",
-      "stars": 12781,
-      "forks": 1893,
-      "stars_today": 508,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 5339,
-        "repo_age_days": 1322,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 730,
-        "pr_count": 1515,
-        "star_fork_ratio": 6.75
-      },
-      "trending_days": 3,
-      "first_seen": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "id": "Jakubantalik/transitions.dev",
-      "name": "transitions.dev",
-      "owner": "Jakubantalik",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "ai_summary": "transitions.dev - UI motion agent, a library of 43+ crafted transitions, a skill that fits your wo... 使用 HTML 开发。",
-      "language": "HTML",
-      "stars": 7745,
-      "forks": 363,
-      "stars_today": 495,
+      "stars": 211596,
+      "forks": 24682,
+      "stars_today": 417,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "Skills",
         "Agent"
       ],
-      "security_score": 100,
+      "security_score": 95,
       "security_details": {
-        "author_age_days": 4104,
-        "repo_age_days": 245,
-        "has_license": true,
+        "author_age_days": 2195,
+        "repo_age_days": 457,
+        "has_license": false,
         "has_readme": true,
-        "issue_count": 20,
-        "pr_count": 70,
-        "star_fork_ratio": 21.34
+        "issue_count": 1673,
+        "pr_count": 1665,
+        "star_fork_ratio": 8.57
       },
       "trending_days": 1,
-      "first_seen": "2026-12-23T00:00:00.000Z"
+      "first_seen": "2026-12-24T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -310,10 +305,9 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "Skills": 8,
-      "Agent": 7,
-      "AI": 6,
-      "金融": 1
+      "AI": 7,
+      "Skills": 6,
+      "Agent": 4
     }
   }
 }

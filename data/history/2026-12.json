@@ -7255,6 +7255,319 @@
           "Agent": 4
         }
       }
+    },
+    {
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T14:19:20.355Z",
+      "projects": [
+        {
+          "id": "ccch1mneyyy/dsh-Go",
+          "name": "dsh-Go",
+          "owner": "ccch1mneyyy",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "ai_summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "language": "Dart",
+          "stars": 76784,
+          "forks": 3182,
+          "stars_today": 2386,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 286,
+            "repo_age_days": 61,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 2099,
+            "pr_count": 1684,
+            "star_fork_ratio": 24.13
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "name": "ui-ux-pro-max-skill",
+          "owner": "nextlevelbuilder",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "ai_summary": "ui-ux-pro-max-skill - An AI skill that provides design intelligence for building professional UI/UX ac... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 171210,
+          "forks": 17822,
+          "stars_today": 1963,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 390,
+            "repo_age_days": 390,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 163,
+            "pr_count": 531,
+            "star_fork_ratio": 9.61
+          },
+          "trending_days": 4,
+          "first_seen": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "id": "kalil0321/reverse-api-engineer",
+          "name": "reverse-api-engineer",
+          "owner": "kalil0321",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "ai_summary": "reverse-api-engineer - Reverse engineer any website into a typed API client. Works with Claude Code, Co... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 10919,
+          "forks": 1014,
+          "stars_today": 1522,
+          "stars_this_week": 3416,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1897,
+            "repo_age_days": 367,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 9,
+            "pr_count": 225,
+            "star_fork_ratio": 10.77
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-24T00:00:00.000Z"
+        },
+        {
+          "id": "pingdotgg/t3code",
+          "name": "t3code",
+          "owner": "pingdotgg",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "ai_summary": "t3code - The best way to control Claude Code, Codex and more from any computer or phone 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 111731,
+          "forks": 18442,
+          "stars_today": 1283,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 1954,
+            "repo_age_days": 319,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 2738,
+            "pr_count": 43682,
+            "star_fork_ratio": 6.06
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-24T00:00:00.000Z"
+        },
+        {
+          "id": "google-gemini/demolab",
+          "name": "demolab",
+          "owner": "google-gemini",
+          "url": "https://github.com/google-gemini/demolab",
+          "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "ai_summary": "demolab - Skills, prompts, and scripts used to build and reproduce Gemini model demos 使用 JavaScript 开发。",
+          "language": "JavaScript",
+          "stars": 9866,
+          "forks": 623,
+          "stars_today": 882,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 1029,
+            "repo_age_days": 66,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 10,
+            "pr_count": 13,
+            "star_fork_ratio": 15.84
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-24T00:00:00.000Z"
+        },
+        {
+          "id": "alibaba/open-code-review",
+          "name": "open-code-review",
+          "owner": "alibaba",
+          "url": "https://github.com/alibaba/open-code-review",
+          "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "ai_summary": "open-code-review - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c... 使用 Go 开发。",
+          "language": "Go",
+          "stars": 61119,
+          "forks": 4725,
+          "stars_today": 455,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 5279,
+            "repo_age_days": 221,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 326,
+            "pr_count": 1556,
+            "star_fork_ratio": 12.94
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-24T00:00:00.000Z"
+        },
+        {
+          "id": "pydantic/monty",
+          "name": "monty",
+          "owner": "pydantic",
+          "url": "https://github.com/pydantic/monty",
+          "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+          "ai_summary": "monty - A secure Python sandbox, written in Rust, for code written by AI. 使用 Rust 开发。",
+          "language": "Rust",
+          "stars": 10061,
+          "forks": 596,
+          "stars_today": 281,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1600,
+            "repo_age_days": 1307,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 325,
+            "pr_count": 1426,
+            "star_fork_ratio": 16.88
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "id": "BerriAI/litellm",
+          "name": "litellm",
+          "owner": "BerriAI",
+          "url": "https://github.com/BerriAI/litellm",
+          "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+          "ai_summary": "litellm - The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 65952,
+          "forks": 14407,
+          "stars_today": 267,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 1459,
+            "repo_age_days": 1247,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 6474,
+            "pr_count": 44891,
+            "star_fork_ratio": 4.58
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "id": "0x0funky/agent-sprite-forge",
+          "name": "agent-sprite-forge",
+          "owner": "0x0funky",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "ai_summary": "agent-sprite-forge - Agent skills that turn a request into 2D game art: characters, moves, maps, and ... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 7226,
+          "forks": 725,
+          "stars_today": 127,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 1164,
+            "repo_age_days": 245,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 16,
+            "pr_count": 9,
+            "star_fork_ratio": 9.97
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "id": "Leonxlnx/cinetic",
+          "name": "cinetic",
+          "owner": "Leonxlnx",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "ai_summary": "cinetic - Cinematic launch films and motion design from code, directed by your coding agen... 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 12678,
+          "forks": 786,
+          "stars_today": 0,
+          "stars_this_week": 9476,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 540,
+            "repo_age_days": 87,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 62,
+            "pr_count": 69,
+            "star_fork_ratio": 16.13
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-25T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 10,
+        "hot": 10,
+        "gem": 0,
+        "by_tag": {
+          "AI": 7,
+          "Skills": 6,
+          "Agent": 4
+        }
+      }
     }
   ]
 }

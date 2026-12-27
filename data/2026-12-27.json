@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:00:37.847Z",
+  "projects": [
+    {
+      "id": "Panniantong/Agent-Reach",
+      "name": "Agent-Reach",
+      "owner": "Panniantong",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "ai_summary": "Agent-Reach - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 125951,
+      "forks": 11415,
+      "stars_today": 1925,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2244,
+        "repo_age_days": 306,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 277,
+        "pr_count": 782,
+        "star_fork_ratio": 11.03
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "id": "Thysrael/Horizon",
+      "name": "Horizon",
+      "owner": "Thysrael",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "ai_summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 20449,
+      "forks": 2789,
+      "stars_today": 1578,
+      "stars_this_week": 2691,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 2270,
+        "repo_age_days": 310,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 44,
+        "pr_count": 276,
+        "star_fork_ratio": 7.33
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "name": "MinerU",
+      "owner": "opendatalab",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "ai_summary": "MinerU - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 86813,
+      "forks": 7089,
+      "stars_today": 962,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1811,
+        "repo_age_days": 1032,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 13,
+        "pr_count": 2096,
+        "star_fork_ratio": 12.25
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "name": "agent-sprite-forge",
+      "owner": "0x0funky",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ai_summary": "agent-sprite-forge - Agent skills that turn a request into 2D game art: characters, moves, maps, and ... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 8582,
+      "forks": 802,
+      "stars_today": 770,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 1166,
+        "repo_age_days": 247,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 20,
+        "pr_count": 12,
+        "star_fork_ratio": 10.7
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "sergebulaev/linkedin-skills",
+      "name": "linkedin-skills",
+      "owner": "sergebulaev",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "ai_summary": "linkedin-skills - Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 7654,
+      "forks": 1131,
+      "stars_today": 679,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "内容创作"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 6103,
+        "repo_age_days": 256,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 14,
+        "pr_count": 85,
+        "star_fork_ratio": 6.77
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "id": "google-gemini/demolab",
+      "name": "demolab",
+      "owner": "google-gemini",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "ai_summary": "demolab - Skills, prompts, and scripts used to build and reproduce Gemini model demos 使用 JavaScript 开发。",
+      "language": "JavaScript",
+      "stars": 11078,
+      "forks": 682,
+      "stars_today": 505,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 1031,
+        "repo_age_days": 68,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 12,
+        "pr_count": 14,
+        "star_fork_ratio": 16.24
+      },
+      "trending_days": 4,
+      "first_seen": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "NVIDIA/warp",
+      "name": "warp",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "ai_summary": "warp - A Python framework for GPU-accelerated simulation, robotics, and machine learnin... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 7829,
+      "forks": 814,
+      "stars_today": 208,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 5343,
+        "repo_age_days": 1744,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 670,
+        "pr_count": 611,
+        "star_fork_ratio": 9.62
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "id": "agegr/pi-web",
+      "name": "pi-web",
+      "owner": "agegr",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "ai_summary": "pi-web - Web UI for the pi coding agent 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 9447,
+      "forks": 1433,
+      "stars_today": 196,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 4220,
+        "repo_age_days": 280,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 10,
+        "pr_count": 1436,
+        "star_fork_ratio": 6.59
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "name": "cinetic",
+      "owner": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "ai_summary": "cinetic - Cinematic launch films and motion design from code, directed by your coding agen... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 14091,
+      "forks": 885,
+      "stars_today": 0,
+      "stars_this_week": 8807,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 542,
+        "repo_age_days": 89,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 72,
+        "pr_count": 79,
+        "star_fork_ratio": 15.92
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "ai_summary": "reverse-api-engineer - Reverse engineer any website into a typed API client. Works with Claude Code, Co... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 13569,
+      "forks": 1248,
+      "stars_today": 0,
+      "stars_this_week": 6164,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1899,
+        "repo_age_days": 368,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 23,
+        "pr_count": 255,
+        "star_fork_ratio": 10.87
+      },
+      "trending_days": 4,
+      "first_seen": "2026-12-24T00:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "total": 10,
+    "hot": 10,
+    "gem": 0,
+    "by_tag": {
+      "AI": 6,
+      "Skills": 7,
+      "Agent": 5,
+      "内容创作": 1
+    }
+  }
+}

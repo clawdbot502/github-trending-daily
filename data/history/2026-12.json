@@ -8517,6 +8517,324 @@
           "内容创作": 1
         }
       }
+    },
+    {
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T15:28:39.758Z",
+      "projects": [
+        {
+          "id": "BitterSecurity/Decepticon",
+          "name": "Decepticon",
+          "owner": "BitterSecurity",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
+          "language": "Python",
+          "stars": 29636,
+          "forks": 5226,
+          "stars_today": 2514,
+          "stars_this_week": 5795,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 596,
+            "repo_age_days": 571,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 110,
+            "pr_count": 1858,
+            "star_fork_ratio": 5.67
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "id": "0x0funky/agent-sprite-forge",
+          "name": "agent-sprite-forge",
+          "owner": "0x0funky",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "ai_summary": "agent-sprite-forge - Agent skills that turn a request into 2D game art: characters, moves, maps, and ... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 12421,
+          "forks": 1030,
+          "stars_today": 2028,
+          "stars_this_week": 3153,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 1168,
+            "repo_age_days": 249,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 30,
+            "pr_count": 41,
+            "star_fork_ratio": 12.06
+          },
+          "trending_days": 5,
+          "first_seen": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "id": "thisnick/agent-wechat",
+          "name": "agent-wechat",
+          "owner": "thisnick",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "ai_summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "language": "Rust",
+          "stars": 4932,
+          "forks": 2057,
+          "stars_today": 1875,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 85,
+          "security_details": {
+            "author_age_days": 4296,
+            "repo_age_days": 331,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 77,
+            "pr_count": 1283,
+            "star_fork_ratio": 2.4
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "id": "Panniantong/Agent-Reach",
+          "name": "Agent-Reach",
+          "owner": "Panniantong",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "ai_summary": "Agent-Reach - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi... 使用 Python 开发。",
+          "language": "Python",
+          "stars": 129808,
+          "forks": 11667,
+          "stars_today": 1682,
+          "stars_this_week": 5726,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2246,
+            "repo_age_days": 308,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 309,
+            "pr_count": 813,
+            "star_fork_ratio": 11.13
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-27T00:00:00.000Z"
+        },
+        {
+          "id": "Thysrael/Horizon",
+          "name": "Horizon",
+          "owner": "Thysrael",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "ai_summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 23434,
+          "forks": 3041,
+          "stars_today": 1223,
+          "stars_this_week": 6163,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 2272,
+            "repo_age_days": 312,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 49,
+            "pr_count": 356,
+            "star_fork_ratio": 7.71
+          },
+          "trending_days": 4,
+          "first_seen": "2026-12-26T00:00:00.000Z"
+        },
+        {
+          "id": "mattpocock/skills",
+          "name": "skills",
+          "owner": "mattpocock",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
+          "language": "Shell",
+          "stars": 360346,
+          "forks": 30502,
+          "stars_today": 1073,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 3528,
+            "repo_age_days": 329,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 227,
+            "pr_count": 295,
+            "star_fork_ratio": 11.81
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-29T00:00:00.000Z"
+        },
+        {
+          "id": "pbakaus/impeccable",
+          "name": "impeccable",
+          "owner": "pbakaus",
+          "url": "https://github.com/pbakaus/impeccable",
+          "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "ai_summary": "impeccable - The design vocabulary for your coding agent. Steer with polish and bolder, revie... 使用 Rust 开发。",
+          "language": "Rust",
+          "stars": 132654,
+          "forks": 8139,
+          "stars_today": 528,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 6574,
+            "repo_age_days": 408,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 78,
+            "pr_count": 1716,
+            "star_fork_ratio": 16.3
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-29T00:00:00.000Z"
+        },
+        {
+          "id": "NousResearch/hermes-agent",
+          "name": "hermes-agent",
+          "owner": "NousResearch",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "ai_summary": "hermes-agent - The agent that grows with you 使用 Python 开发。",
+          "language": "Python",
+          "stars": 277250,
+          "forks": 63775,
+          "stars_today": 365,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 1318,
+            "repo_age_days": 524,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 58416,
+            "pr_count": 130272,
+            "star_fork_ratio": 4.35
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-29T00:00:00.000Z"
+        },
+        {
+          "id": "infiniflow/ragflow",
+          "name": "ragflow",
+          "owner": "infiniflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+          "ai_summary": "ragflow - RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi... 使用 Go 开发。",
+          "language": "Go",
+          "stars": 96477,
+          "forks": 11833,
+          "stars_today": 273,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2322,
+            "repo_age_days": 1113,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 993,
+            "pr_count": 15095,
+            "star_fork_ratio": 8.15
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-29T00:00:00.000Z"
+        },
+        {
+          "id": "shinyobjectz/raea",
+          "name": "raea",
+          "owner": "shinyobjectz",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "ai_summary": "raea - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a... 使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 7280,
+          "forks": 574,
+          "stars_today": 222,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 689,
+            "repo_age_days": 71,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 18,
+            "pr_count": 844,
+            "star_fork_ratio": 12.68
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-29T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 10,
+        "hot": 10,
+        "gem": 0,
+        "by_tag": {
+          "Skills": 8,
+          "Agent": 8,
+          "AI": 6
+        }
+      }
     }
   ]
 }

@@ -1,37 +1,7 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:28:39.758Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:43:48.559Z",
   "projects": [
-    {
-      "id": "BitterSecurity/Decepticon",
-      "name": "Decepticon",
-      "owner": "BitterSecurity",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
-      "language": "Python",
-      "stars": 29636,
-      "forks": 5226,
-      "stars_today": 2514,
-      "stars_this_week": 5795,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 596,
-        "repo_age_days": 571,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 110,
-        "pr_count": 1858,
-        "star_fork_ratio": 5.67
-      },
-      "trending_days": 2,
-      "first_seen": "2026-12-28T00:00:00.000Z"
-    },
     {
       "id": "0x0funky/agent-sprite-forge",
       "name": "agent-sprite-forge",
@@ -40,10 +10,10 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "ai_summary": "agent-sprite-forge - Agent skills that turn a request into 2D game art: characters, moves, maps, and ... 使用 Python 开发。",
       "language": "Python",
-      "stars": 12421,
-      "forks": 1030,
-      "stars_today": 2028,
-      "stars_this_week": 3153,
+      "stars": 14418,
+      "forks": 1159,
+      "stars_today": 2252,
+      "stars_this_week": 5225,
       "category": "hot",
       "tags": [
         "Skills",
@@ -51,107 +21,46 @@
       ],
       "security_score": 95,
       "security_details": {
-        "author_age_days": 1168,
-        "repo_age_days": 249,
+        "author_age_days": 1169,
+        "repo_age_days": 250,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 30,
-        "pr_count": 41,
-        "star_fork_ratio": 12.06
+        "issue_count": 25,
+        "pr_count": 65,
+        "star_fork_ratio": 12.44
       },
-      "trending_days": 5,
+      "trending_days": 6,
       "first_seen": "2026-12-25T00:00:00.000Z"
     },
     {
-      "id": "thisnick/agent-wechat",
-      "name": "agent-wechat",
-      "owner": "thisnick",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "ai_summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "stars": 4932,
-      "forks": 2057,
-      "stars_today": 1875,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 85,
-      "security_details": {
-        "author_age_days": 4296,
-        "repo_age_days": 331,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 77,
-        "pr_count": 1283,
-        "star_fork_ratio": 2.4
-      },
-      "trending_days": 2,
-      "first_seen": "2026-12-28T00:00:00.000Z"
-    },
-    {
-      "id": "Panniantong/Agent-Reach",
-      "name": "Agent-Reach",
-      "owner": "Panniantong",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "ai_summary": "Agent-Reach - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi... 使用 Python 开发。",
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "ai_summary": "Decepticon - Autonomous Hacking Agent for Red Team 使用 Python 开发。",
       "language": "Python",
-      "stars": 129808,
-      "forks": 11667,
-      "stars_today": 1682,
-      "stars_this_week": 5726,
+      "stars": 31478,
+      "forks": 5522,
+      "stars_today": 2028,
+      "stars_this_week": 7201,
       "category": "hot",
       "tags": [
-        "AI",
         "Skills",
         "Agent"
       ],
-      "security_score": 100,
+      "security_score": 90,
       "security_details": {
-        "author_age_days": 2246,
-        "repo_age_days": 308,
+        "author_age_days": 597,
+        "repo_age_days": 572,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 309,
-        "pr_count": 813,
-        "star_fork_ratio": 11.13
+        "issue_count": 104,
+        "pr_count": 1888,
+        "star_fork_ratio": 5.7
       },
       "trending_days": 3,
-      "first_seen": "2026-12-27T00:00:00.000Z"
-    },
-    {
-      "id": "Thysrael/Horizon",
-      "name": "Horizon",
-      "owner": "Thysrael",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "ai_summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "stars": 23434,
-      "forks": 3041,
-      "stars_today": 1223,
-      "stars_this_week": 6163,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 95,
-      "security_details": {
-        "author_age_days": 2272,
-        "repo_age_days": 312,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 49,
-        "pr_count": 356,
-        "star_fork_ratio": 7.71
-      },
-      "trending_days": 4,
-      "first_seen": "2026-12-26T00:00:00.000Z"
+      "first_seen": "2026-12-28T00:00:00.000Z"
     },
     {
       "id": "mattpocock/skills",
@@ -161,9 +70,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
       "language": "Shell",
-      "stars": 360346,
-      "forks": 30502,
-      "stars_today": 1073,
+      "stars": 361898,
+      "forks": 30605,
+      "stars_today": 1703,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -173,16 +82,45 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 3528,
-        "repo_age_days": 329,
+        "author_age_days": 3529,
+        "repo_age_days": 330,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 227,
+        "issue_count": 233,
         "pr_count": 295,
-        "star_fork_ratio": 11.81
+        "star_fork_ratio": 11.82
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "togg53192-cmd/jailbreaks",
+      "name": "jailbreaks",
+      "owner": "togg53192-cmd",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "ai_summary": "jailbreaks - LIST OF ALL MY JAILBREAKS 使用 多语言 开发。",
+      "language": "",
+      "stars": 32464,
+      "forks": 6737,
+      "stars_today": 1158,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 70,
+      "security_details": {
+        "author_age_days": 522,
+        "repo_age_days": 194,
+        "has_license": false,
+        "has_readme": true,
+        "issue_count": 85,
+        "pr_count": 29,
+        "star_fork_ratio": 4.82
       },
       "trending_days": 1,
-      "first_seen": "2026-12-29T00:00:00.000Z"
+      "first_seen": "2026-12-30T00:00:00.000Z"
     },
     {
       "id": "pbakaus/impeccable",
@@ -192,9 +130,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "ai_summary": "impeccable - The design vocabulary for your coding agent. Steer with polish and bolder, revie... 使用 Rust 开发。",
       "language": "Rust",
-      "stars": 132654,
-      "forks": 8139,
-      "stars_today": 528,
+      "stars": 133630,
+      "forks": 8180,
+      "stars_today": 1077,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -204,16 +142,77 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 6574,
-        "repo_age_days": 408,
+        "author_age_days": 6575,
+        "repo_age_days": 409,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 78,
-        "pr_count": 1716,
-        "star_fork_ratio": 16.3
+        "issue_count": 81,
+        "pr_count": 1721,
+        "star_fork_ratio": 16.34
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "name": "MinerU",
+      "owner": "opendatalab",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "ai_summary": "MinerU - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 89384,
+      "forks": 7208,
+      "stars_today": 1025,
+      "stars_this_week": 3455,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1814,
+        "repo_age_days": 1035,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 12,
+        "pr_count": 2133,
+        "star_fork_ratio": 12.4
       },
       "trending_days": 1,
-      "first_seen": "2026-12-29T00:00:00.000Z"
+      "first_seen": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "thisnick/agent-wechat",
+      "name": "agent-wechat",
+      "owner": "thisnick",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "ai_summary": "agent-wechat - Paused. Updates: thisnick.me/updates 使用 HTML 开发。",
+      "language": "HTML",
+      "stars": 5727,
+      "forks": 2308,
+      "stars_today": 978,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 4297,
+        "repo_age_days": 332,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 82,
+        "pr_count": 1285,
+        "star_fork_ratio": 2.48
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-28T00:00:00.000Z"
     },
     {
       "id": "NousResearch/hermes-agent",
@@ -223,9 +222,9 @@
       "description": "The agent that grows with you",
       "ai_summary": "hermes-agent - The agent that grows with you 使用 Python 开发。",
       "language": "Python",
-      "stars": 277250,
-      "forks": 63775,
-      "stars_today": 365,
+      "stars": 277950,
+      "forks": 63903,
+      "stars_today": 779,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -234,15 +233,15 @@
       ],
       "security_score": 80,
       "security_details": {
-        "author_age_days": 1318,
-        "repo_age_days": 524,
+        "author_age_days": 1319,
+        "repo_age_days": 525,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 58416,
-        "pr_count": 130272,
+        "issue_count": 58218,
+        "pr_count": 130650,
         "star_fork_ratio": 4.35
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-29T00:00:00.000Z"
     },
     {
@@ -253,9 +252,9 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "ai_summary": "ragflow - RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi... 使用 Go 开发。",
       "language": "Go",
-      "stars": 96477,
-      "forks": 11833,
-      "stars_today": 273,
+      "stars": 97049,
+      "forks": 11898,
+      "stars_today": 626,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -264,45 +263,46 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 2322,
-        "repo_age_days": 1113,
+        "author_age_days": 2323,
+        "repo_age_days": 1114,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 993,
-        "pr_count": 15095,
-        "star_fork_ratio": 8.15
+        "issue_count": 943,
+        "pr_count": 15195,
+        "star_fork_ratio": 8.16
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-29T00:00:00.000Z"
     },
     {
-      "id": "shinyobjectz/raea",
-      "name": "raea",
-      "owner": "shinyobjectz",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "ai_summary": "raea - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a... 使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 7280,
-      "forks": 574,
-      "stars_today": 222,
+      "id": "obra/superpowers",
+      "name": "superpowers",
+      "owner": "obra",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "ai_summary": "superpowers - An agentic skills framework & software development methodology that works. 使用 Shell 开发。",
+      "language": "Shell",
+      "stars": 345895,
+      "forks": 30644,
+      "stars_today": 584,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "AI"
+        "Skills",
+        "Agent"
       ],
-      "security_score": 90,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 689,
-        "repo_age_days": 71,
+        "author_age_days": 6563,
+        "repo_age_days": 446,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 18,
-        "pr_count": 844,
-        "star_fork_ratio": 12.68
+        "issue_count": 252,
+        "pr_count": 1452,
+        "star_fork_ratio": 11.29
       },
       "trending_days": 1,
-      "first_seen": "2026-12-29T00:00:00.000Z"
+      "first_seen": "2026-12-30T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -310,9 +310,9 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "Skills": 8,
-      "Agent": 8,
-      "AI": 6
+      "Skills": 9,
+      "Agent": 9,
+      "AI": 4
     }
   }
 }

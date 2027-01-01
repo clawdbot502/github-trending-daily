@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T14:55:21.178Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:25:19.426Z",
   "projects": [
     {
       "id": "mattpocock/skills",
@@ -10,9 +10,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "ai_summary": "skills - Skills for Real Engineers. Straight from my .agents directory. 使用 Shell 开发。",
       "language": "Shell",
-      "stars": 363240,
-      "forks": 30712,
-      "stars_today": 1482,
+      "stars": 364285,
+      "forks": 30815,
+      "stars_today": 1052,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -22,46 +22,16 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 3530,
-        "repo_age_days": 331,
+        "author_age_days": 3531,
+        "repo_age_days": 332,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 247,
+        "issue_count": 241,
         "pr_count": 295,
-        "star_fork_ratio": 11.83
+        "star_fork_ratio": 11.82
       },
-      "trending_days": 3,
+      "trending_days": 4,
       "first_seen": "2026-12-29T00:00:00.000Z"
-    },
-    {
-      "id": "0x0funky/agent-sprite-forge",
-      "name": "agent-sprite-forge",
-      "owner": "0x0funky",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "ai_summary": "agent-sprite-forge - Agent skills that turn a request into 2D game art: characters, moves, maps, and ... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 15605,
-      "forks": 1264,
-      "stars_today": 1251,
-      "stars_this_week": 7338,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 95,
-      "security_details": {
-        "author_age_days": 1170,
-        "repo_age_days": 251,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 39,
-        "pr_count": 75,
-        "star_fork_ratio": 12.35
-      },
-      "trending_days": 7,
-      "first_seen": "2026-12-25T00:00:00.000Z"
     },
     {
       "id": "firecrawl/firecrawl",
@@ -71,9 +41,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "ai_summary": "firecrawl - Firecrawl is the knowledge infrastructure to make your agents smarter. It connec... 使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 227019,
-      "forks": 11833,
-      "stars_today": 1192,
+      "stars": 227934,
+      "forks": 11897,
+      "stars_today": 912,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -82,134 +52,15 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 1310,
-        "repo_age_days": 989,
+        "author_age_days": 1311,
+        "repo_age_days": 990,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 1283,
-        "pr_count": 5421,
-        "star_fork_ratio": 19.19
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-31T00:00:00.000Z"
-    },
-    {
-      "id": "opendatalab/MinerU",
-      "name": "MinerU",
-      "owner": "opendatalab",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "ai_summary": "MinerU - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 90307,
-      "forks": 7253,
-      "stars_today": 971,
-      "stars_this_week": 3770,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 1815,
-        "repo_age_days": 1036,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 14,
-        "pr_count": 2134,
-        "star_fork_ratio": 12.45
+        "issue_count": 1318,
+        "pr_count": 5444,
+        "star_fork_ratio": 19.16
       },
       "trending_days": 2,
-      "first_seen": "2026-12-30T00:00:00.000Z"
-    },
-    {
-      "id": "shinyobjectz/raea",
-      "name": "raea",
-      "owner": "shinyobjectz",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "ai_summary": "raea - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a... 使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 9122,
-      "forks": 663,
-      "stars_today": 430,
-      "stars_this_week": 2202,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 690,
-        "repo_age_days": 73,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 18,
-        "pr_count": 887,
-        "star_fork_ratio": 13.76
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-31T00:00:00.000Z"
-    },
-    {
-      "id": "bytedance/deer-flow",
-      "name": "deer-flow",
-      "owner": "bytedance",
-      "url": "https://github.com/bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "ai_summary": "deer-flow - An open-source long-horizon SuperAgent harness that researches, codes, and creat... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 88081,
-      "forks": 12627,
-      "stars_today": 329,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 5008,
-        "repo_age_days": 603,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 962,
-        "pr_count": 6697,
-        "star_fork_ratio": 6.98
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-31T00:00:00.000Z"
-    },
-    {
-      "id": "KeygraphHQ/shannon",
-      "name": "shannon",
-      "owner": "KeygraphHQ",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "ai_summary": "shannon - Shannon is an AI pentester for web applications and APIs. It analyzes your sourc... 使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 55816,
-      "forks": 6589,
-      "stars_today": 178,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 833,
-        "repo_age_days": 460,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 30,
-        "pr_count": 336,
-        "star_fork_ratio": 8.47
-      },
-      "trending_days": 1,
       "first_seen": "2026-12-31T00:00:00.000Z"
     },
     {
@@ -220,9 +71,9 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "ai_summary": "maigret - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites 使用 Python 开发。",
       "language": "Python",
-      "stars": 42688,
-      "forks": 3562,
-      "stars_today": 134,
+      "stars": 43427,
+      "forks": 3610,
+      "stars_today": 683,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -230,77 +81,226 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 3425,
-        "repo_age_days": 2378,
+        "author_age_days": 3426,
+        "repo_age_days": 2379,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 69,
-        "pr_count": 1968,
-        "star_fork_ratio": 11.98
+        "issue_count": 80,
+        "pr_count": 2005,
+        "star_fork_ratio": 12.03
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-31T00:00:00.000Z"
     },
     {
-      "id": "ccch1mneyyy/dsh-Go",
-      "name": "dsh-Go",
-      "owner": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "ai_summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars": 86989,
-      "forks": 3583,
-      "stars_today": 0,
-      "stars_this_week": 15456,
+      "id": "KeygraphHQ/shannon",
+      "name": "shannon",
+      "owner": "KeygraphHQ",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "ai_summary": "shannon - Shannon is an AI pentester for web applications and APIs. It analyzes your sourc... 使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 56259,
+      "forks": 6636,
+      "stars_today": 450,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 834,
+        "repo_age_days": 461,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 33,
+        "pr_count": 339,
+        "star_fork_ratio": 8.48
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "id": "DavidHDev/react-bits",
+      "name": "react-bits",
+      "owner": "DavidHDev",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "ai_summary": "react-bits - The largest open-source library of animated, interactive, and customizable React... 使用 JavaScript 开发。",
+      "language": "JavaScript",
+      "stars": 56286,
+      "forks": 2937,
+      "stars_today": 374,
+      "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI",
         "Skills",
         "Agent"
       ],
-      "security_score": 80,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 292,
-        "repo_age_days": 67,
+        "author_age_days": 2847,
+        "repo_age_days": 878,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 2301,
-        "pr_count": 1740,
-        "star_fork_ratio": 24.28
+        "issue_count": 10,
+        "pr_count": 365,
+        "star_fork_ratio": 19.16
       },
       "trending_days": 1,
-      "first_seen": "2026-12-31T00:00:00.000Z"
+      "first_seen": "2027-01-01T00:00:00.000Z"
     },
     {
-      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "name": "ui-ux-pro-max-skill",
-      "owner": "nextlevelbuilder",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "ai_summary": "ui-ux-pro-max-skill - An AI skill that provides design intelligence for building professional UI/UX ac... 使用 Python 开发。",
-      "language": "Python",
-      "stars": 177155,
-      "forks": 18288,
-      "stars_today": 0,
-      "stars_this_week": 8594,
+      "id": "hatchet-dev/hatchet",
+      "name": "hatchet",
+      "owner": "hatchet-dev",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "ai_summary": "hatchet - 🪓 An orchestration engine for background tasks, AI agents, and durable workflow... 使用 Go 开发。",
+      "language": "Go",
+      "stars": 8975,
+      "forks": 613,
+      "stars_today": 313,
+      "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI",
-        "Skills"
+        "Skills",
+        "Agent"
       ],
-      "security_score": 90,
+      "security_score": 100,
       "security_details": {
-        "author_age_days": 396,
-        "repo_age_days": 396,
+        "author_age_days": 1507,
+        "repo_age_days": 1112,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 301,
-        "pr_count": 646,
-        "star_fork_ratio": 9.69
+        "issue_count": 61,
+        "pr_count": 5201,
+        "star_fork_ratio": 14.64
       },
       "trending_days": 1,
-      "first_seen": "2026-12-31T00:00:00.000Z"
+      "first_seen": "2027-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "unslothai/unsloth",
+      "name": "unsloth",
+      "owner": "unslothai",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "ai_summary": "unsloth - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 86420,
+      "forks": 8116,
+      "stars_today": 244,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1143,
+        "repo_age_days": 1128,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 1184,
+        "pr_count": 22962,
+        "star_fork_ratio": 10.65
+      },
+      "trending_days": 1,
+      "first_seen": "2027-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "huggingface/speech-to-speech",
+      "name": "speech-to-speech",
+      "owner": "huggingface",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "ai_summary": "speech-to-speech - Build voice agents with open-source models 使用 Python 开发。",
+      "language": "Python",
+      "stars": 14527,
+      "forks": 1798,
+      "stars_today": 225,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 3610,
+        "repo_age_days": 876,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 132,
+        "pr_count": 731,
+        "star_fork_ratio": 8.08
+      },
+      "trending_days": 1,
+      "first_seen": "2027-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "t8y2/motty",
+      "name": "motty",
+      "owner": "t8y2",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "ai_summary": "motty - SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window —... 使用 Go 开发。",
+      "language": "Go",
+      "stars": 6686,
+      "forks": 610,
+      "stars_today": 160,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2167,
+        "repo_age_days": 71,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 685,
+        "pr_count": 1620,
+        "star_fork_ratio": 10.96
+      },
+      "trending_days": 1,
+      "first_seen": "2027-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "NVIDIA/SkillEvaluator",
+      "name": "SkillEvaluator",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "ai_summary": "SkillEvaluator - Multi-tier framework for evaluating AI agent skills and plugins with quality gat... 使用 Python 开发。",
+      "language": "Python",
+      "stars": 5530,
+      "forks": 494,
+      "stars_today": 153,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 5348,
+        "repo_age_days": 191,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 48,
+        "pr_count": 1115,
+        "star_fork_ratio": 11.19
+      },
+      "trending_days": 1,
+      "first_seen": "2027-01-01T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -308,8 +308,8 @@
     "hot": 10,
     "gem": 0,
     "by_tag": {
-      "AI": 7,
-      "Skills": 7,
+      "AI": 8,
+      "Skills": 6,
       "Agent": 6
     }
   }
